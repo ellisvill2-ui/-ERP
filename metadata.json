@@ -1,0 +1,6 @@
+{
+  "name": "ATELIER OPS — 명품 병행수입 통합 OMS/ERP & D2C",
+  "description": "해외 소싱·통관 원가산정, 엑셀 자동입고, 불변 재고 원장, R2 상세페이지 빌더, 멀티채널 동기화, 통합 CS/RMA 및 자사몰 D2C를 아우르는 명품 병행수입 통합 운영 플랫폼",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

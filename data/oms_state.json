@@ -1,0 +1,2765 @@
+{
+  "products": [
+    {
+      "id": "PROD-CH-FLAP",
+      "styleCode": "A01112-Y01295-94305",
+      "brand": "CHANEL",
+      "nameKo": "클래식 미디움 플랩백 블랙 금장 램스킨",
+      "nameEn": "Classic Medium Flap Bag Black GHW",
+      "category": "BAG",
+      "season": "26SS",
+      "originCountry": "France",
+      "material": "100% Lambskin Leather · Brushed Gold Hardware",
+      "isPreOrder": false,
+      "heroImageUrl": "/src/assets/images/luxury_bag_hero_1797396427454.jpg",
+      "galleryImageUrls": [
+        "/src/assets/images/luxury_bag_hero_1797396427454.jpg",
+        "/src/assets/images/luxury_qc_dustbag_1797396428953.jpg"
+      ],
+      "qcSampleImageUrl": "/src/assets/images/luxury_qc_dustbag_1797396428953.jpg"
+    },
+    {
+      "id": "PROD-CE-TOTE",
+      "styleCode": "190402BNZ-02NT",
+      "brand": "CELINE",
+      "nameKo": "카바스 캔버스 카프스킨 트림 토트백",
+      "nameEn": "Cabas Canvas & Cognac Calfskin Tote",
+      "category": "BAG",
+      "season": "26SS",
+      "originCountry": "Italy",
+      "material": "Natural Cotton Canvas · Vegetal Calfskin Trim",
+      "isPreOrder": false,
+      "heroImageUrl": "/src/assets/images/luxury_tote_canvas_1797396428872.jpg",
+      "galleryImageUrls": [
+        "/src/assets/images/luxury_tote_canvas_1797396428872.jpg",
+        "/src/assets/images/luxury_qc_dustbag_1797396428953.jpg"
+      ],
+      "qcSampleImageUrl": "/src/assets/images/luxury_qc_dustbag_1797396428953.jpg"
+    },
+    {
+      "id": "PROD-CP-ACHILLES",
+      "styleCode": "1528-0506-WHT",
+      "brand": "COMMON PROJECTS",
+      "nameKo": "아킬레스 로우 스웨이드 힐탭 스니커즈 화이트",
+      "nameEn": "Achilles Low Calfskin Sneakers White/Suede",
+      "category": "SHOES",
+      "season": "26SS",
+      "originCountry": "Italy",
+      "material": "Full-Grain Italian Nappa Leather · Margom Rubber Sole",
+      "isPreOrder": false,
+      "heroImageUrl": "/src/assets/images/luxury_sneakers_white_1797396427747.jpg",
+      "galleryImageUrls": [
+        "/src/assets/images/luxury_sneakers_white_1797396427747.jpg"
+      ],
+      "qcSampleImageUrl": "/src/assets/images/luxury_qc_dustbag_1797396428953.jpg"
+    },
+    {
+      "id": "PROD-MM-MANUELA",
+      "styleCode": "10160139-001",
+      "brand": "MAX MARA",
+      "nameKo": "마담 더블 브레스티드 카멜 울 코트",
+      "nameEn": "Madame Double-Breasted Camel Wool Coat",
+      "category": "APPAREL",
+      "season": "26FW Pre-Order",
+      "originCountry": "Italy",
+      "material": "90% Virgin Wool, 10% Cashmere · Silk Lining",
+      "isPreOrder": true,
+      "heroImageUrl": "/src/assets/images/luxury_coat_camel_1797396428072.jpg",
+      "galleryImageUrls": [
+        "/src/assets/images/luxury_coat_camel_1797396428072.jpg"
+      ],
+      "qcSampleImageUrl": "/src/assets/images/luxury_qc_dustbag_1797396428953.jpg"
+    },
+    {
+      "id": "PROD-HM-PICOTIN",
+      "styleCode": "H056289CK-18",
+      "brand": "HERMÈS",
+      "nameKo": "피코탄 락 18 에토프 토고 팔라듐 하드웨어",
+      "nameEn": "Picotin Lock 18 Etoupe Clemence PHW",
+      "category": "BAG",
+      "season": "26SS Boutique",
+      "originCountry": "France",
+      "material": "100% Taurillon Clemence Leather · Palladium Hardware",
+      "isPreOrder": false,
+      "heroImageUrl": "/src/assets/images/luxury_tote_canvas_1797396428872.jpg",
+      "galleryImageUrls": [
+        "/src/assets/images/luxury_tote_canvas_1797396428872.jpg",
+        "/src/assets/images/luxury_qc_dustbag_1797396428953.jpg"
+      ],
+      "qcSampleImageUrl": "/src/assets/images/luxury_qc_dustbag_1797396428953.jpg"
+    },
+    {
+      "id": "PROD-PR-GABARDINE",
+      "styleCode": "291926-1WQ8-F0002",
+      "brand": "PRADA",
+      "nameKo": "리나일론 개버딘 더블 트렌치 코트 블랙",
+      "nameEn": "Re-Nylon Gabardine Trench Coat Black",
+      "category": "APPAREL",
+      "season": "26SS",
+      "originCountry": "Italy",
+      "material": "100% Recycled Polyamide Re-Nylon · Enameled Triangle Logo",
+      "isPreOrder": false,
+      "heroImageUrl": "/src/assets/images/luxury_coat_camel_1797396428072.jpg",
+      "galleryImageUrls": [
+        "/src/assets/images/luxury_coat_camel_1797396428072.jpg",
+        "/src/assets/images/luxury_qc_dustbag_1797396428953.jpg"
+      ],
+      "qcSampleImageUrl": "/src/assets/images/luxury_qc_dustbag_1797396428953.jpg"
+    },
+    {
+      "id": "PROD-MU-WANDER",
+      "styleCode": "5BC125-N88-F0002",
+      "brand": "MIU MIU",
+      "nameKo": "완더 마테라쎄 나파 레더 미니 호보백",
+      "nameEn": "Wander Matelassé Nappa Leather Mini Hobo",
+      "category": "BAG",
+      "season": "26SS",
+      "originCountry": "Italy",
+      "material": "100% Matelassé Nappa Leather · Gold-Tone Hardware",
+      "isPreOrder": false,
+      "heroImageUrl": "/src/assets/images/luxury_bag_hero_1797396427454.jpg",
+      "galleryImageUrls": [
+        "/src/assets/images/luxury_bag_hero_1797396427454.jpg",
+        "/src/assets/images/luxury_qc_dustbag_1797396428953.jpg"
+      ],
+      "qcSampleImageUrl": "/src/assets/images/luxury_qc_dustbag_1797396428953.jpg"
+    }
+  ],
+  "skus": [
+    {
+      "id": "SKU-CH-FLAP-OS",
+      "skuCode": "CH-FLAP-BLK-OS",
+      "barcode": "8809912001011",
+      "productId": "PROD-CH-FLAP",
+      "color": "Black / Gold HW",
+      "rawSize": "OS",
+      "normalizedSize": "ONE SIZE",
+      "sizeSystem": "FREE",
+      "landedCostKrw": 11420000,
+      "baseRetailPriceKrw": 14950000,
+      "safetyStock": 1
+    },
+    {
+      "id": "SKU-CE-TOTE-OS",
+      "skuCode": "CE-CABA-NAT-OS",
+      "barcode": "8809912002025",
+      "productId": "PROD-CE-TOTE",
+      "color": "Natural / Tan",
+      "rawSize": "OS",
+      "normalizedSize": "ONE SIZE",
+      "sizeSystem": "FREE",
+      "landedCostKrw": 1840000,
+      "baseRetailPriceKrw": 2680000,
+      "safetyStock": 2
+    },
+    {
+      "id": "SKU-CP-ACH-38",
+      "skuCode": "CP-ACH-WHT-EU38",
+      "barcode": "8809912003039",
+      "productId": "PROD-CP-ACHILLES",
+      "color": "White / Sand Suede",
+      "rawSize": "EU 38",
+      "normalizedSize": "EU 38",
+      "sizeSystem": "EU",
+      "landedCostKrw": 385000,
+      "baseRetailPriceKrw": 590000,
+      "safetyStock": 2
+    },
+    {
+      "id": "SKU-CP-ACH-41",
+      "skuCode": "CP-ACH-WHT-EU41",
+      "barcode": "8809912003046",
+      "productId": "PROD-CP-ACHILLES",
+      "color": "White / Sand Suede",
+      "rawSize": "EU 41",
+      "normalizedSize": "EU 41",
+      "sizeSystem": "EU",
+      "landedCostKrw": 385000,
+      "baseRetailPriceKrw": 590000,
+      "safetyStock": 2
+    },
+    {
+      "id": "SKU-MM-COAT-40",
+      "skuCode": "MM-MADM-CML-IT40",
+      "barcode": "8809912004050",
+      "productId": "PROD-MM-MANUELA",
+      "color": "Camel",
+      "rawSize": "IT 40",
+      "normalizedSize": "IT 40",
+      "sizeSystem": "IT",
+      "landedCostKrw": 2980000,
+      "baseRetailPriceKrw": 4380000,
+      "safetyStock": 1
+    },
+    {
+      "id": "SKU-MM-COAT-42",
+      "skuCode": "MM-MADM-CML-IT42",
+      "barcode": "8809912004067",
+      "productId": "PROD-MM-MANUELA",
+      "color": "Camel",
+      "rawSize": "IT 42",
+      "normalizedSize": "IT 42",
+      "sizeSystem": "IT",
+      "landedCostKrw": 2980000,
+      "baseRetailPriceKrw": 4380000,
+      "safetyStock": 1
+    },
+    {
+      "id": "SKU-HM-PICO18-OS",
+      "skuCode": "HM-PICO18-ETP-OS",
+      "barcode": "8809912005019",
+      "productId": "PROD-HM-PICOTIN",
+      "color": "Etoupe / PHW",
+      "rawSize": "18",
+      "normalizedSize": "ONE SIZE",
+      "sizeSystem": "FREE",
+      "landedCostKrw": 5250000,
+      "baseRetailPriceKrw": 7150000,
+      "safetyStock": 1
+    },
+    {
+      "id": "SKU-PR-TRENCH-40",
+      "skuCode": "PR-RNLN-BLK-IT40",
+      "barcode": "8809912006023",
+      "productId": "PROD-PR-GABARDINE",
+      "color": "Nero Black",
+      "rawSize": "IT 40",
+      "normalizedSize": "IT 40",
+      "sizeSystem": "IT",
+      "landedCostKrw": 2640000,
+      "baseRetailPriceKrw": 3890000,
+      "safetyStock": 1
+    },
+    {
+      "id": "SKU-MU-WANDER-OS",
+      "skuCode": "MU-WNDR-BLK-OS",
+      "barcode": "8809912007037",
+      "productId": "PROD-MU-WANDER",
+      "color": "Nero / Gold",
+      "rawSize": "OS",
+      "normalizedSize": "ONE SIZE",
+      "sizeSystem": "FREE",
+      "landedCostKrw": 2120000,
+      "baseRetailPriceKrw": 3180000,
+      "safetyStock": 1
+    }
+  ],
+  "balances": [
+    {
+      "skuId": "SKU-CH-FLAP-OS",
+      "physicalQty": 2,
+      "reservedQty": 1,
+      "availableQty": 1,
+      "inboundExpectedQty": 1,
+      "returnInspectingQty": 0,
+      "damagedQty": 0,
+      "version": 4,
+      "updatedAt": "2026-12-16T03:14:19.641Z"
+    },
+    {
+      "skuId": "SKU-CE-TOTE-OS",
+      "physicalQty": 4,
+      "reservedQty": 1,
+      "availableQty": 3,
+      "inboundExpectedQty": 2,
+      "returnInspectingQty": 1,
+      "damagedQty": 0,
+      "version": 6,
+      "updatedAt": "2026-12-16T04:14:19.641Z"
+    },
+    {
+      "skuId": "SKU-CP-ACH-38",
+      "physicalQty": 3,
+      "reservedQty": 0,
+      "availableQty": 3,
+      "inboundExpectedQty": 4,
+      "returnInspectingQty": 0,
+      "damagedQty": 0,
+      "version": 3,
+      "updatedAt": "2026-12-16T00:14:19.641Z"
+    },
+    {
+      "skuId": "SKU-CP-ACH-41",
+      "physicalQty": 1,
+      "reservedQty": 0,
+      "availableQty": 1,
+      "inboundExpectedQty": 3,
+      "returnInspectingQty": 0,
+      "damagedQty": 1,
+      "version": 5,
+      "updatedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "skuId": "SKU-MM-COAT-40",
+      "physicalQty": 2,
+      "reservedQty": 0,
+      "availableQty": 2,
+      "inboundExpectedQty": 3,
+      "returnInspectingQty": 0,
+      "damagedQty": 0,
+      "version": 2,
+      "updatedAt": "2026-12-15T21:14:19.641Z"
+    },
+    {
+      "skuId": "SKU-MM-COAT-42",
+      "physicalQty": 2,
+      "reservedQty": 0,
+      "availableQty": 2,
+      "inboundExpectedQty": 2,
+      "returnInspectingQty": 0,
+      "damagedQty": 0,
+      "version": 2,
+      "updatedAt": "2026-12-15T21:14:19.641Z"
+    },
+    {
+      "skuId": "SKU-HM-PICO18-OS",
+      "physicalQty": 2,
+      "reservedQty": 1,
+      "availableQty": 1,
+      "inboundExpectedQty": 1,
+      "returnInspectingQty": 0,
+      "damagedQty": 0,
+      "version": 3,
+      "updatedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "skuId": "SKU-PR-TRENCH-40",
+      "physicalQty": 2,
+      "reservedQty": 0,
+      "availableQty": 2,
+      "inboundExpectedQty": 2,
+      "returnInspectingQty": 0,
+      "damagedQty": 0,
+      "version": 2,
+      "updatedAt": "2026-12-15T23:14:19.641Z"
+    },
+    {
+      "skuId": "SKU-MU-WANDER-OS",
+      "physicalQty": 3,
+      "reservedQty": 0,
+      "availableQty": 3,
+      "inboundExpectedQty": 2,
+      "returnInspectingQty": 0,
+      "damagedQty": 0,
+      "version": 2,
+      "updatedAt": "2026-12-16T01:14:19.641Z"
+    }
+  ],
+  "units": [
+    {
+      "id": "UNIT-001",
+      "serialCode": "AT-CH26-0001",
+      "skuId": "SKU-CH-FLAP-OS",
+      "skuCode": "CH-FLAP-BLK-OS",
+      "productName": "CHANEL 클래식 미디움 플랩백 블랙 금장 램스킨",
+      "state": "RESERVED",
+      "hasDustbag": true,
+      "hasOriginalBox": true,
+      "hasGuaranteeCard": true,
+      "hasExtraTag": true,
+      "qcPhotoUrls": [
+        "/src/assets/images/luxury_qc_dustbag_1797396428953.jpg",
+        "/src/assets/images/luxury_bag_hero_1797396427454.jpg"
+      ],
+      "qcNotes": "금장 하드웨어 보호 필름 부착 상태 양호, 마이크로칩 정상 스캔",
+      "locationBin": "VLT-A1-01",
+      "batchId": "BATCH-2601",
+      "createdAt": "2026-12-14T05:14:19.641Z"
+    },
+    {
+      "id": "UNIT-002",
+      "serialCode": "AT-CH26-0002",
+      "skuId": "SKU-CH-FLAP-OS",
+      "skuCode": "CH-FLAP-BLK-OS",
+      "productName": "CHANEL 클래식 미디움 플랩백 블랙 금장 램스킨",
+      "state": "IN_STOCK",
+      "hasDustbag": true,
+      "hasOriginalBox": true,
+      "hasGuaranteeCard": true,
+      "hasExtraTag": true,
+      "qcPhotoUrls": [
+        "/src/assets/images/luxury_qc_dustbag_1797396428953.jpg",
+        "/src/assets/images/luxury_bag_hero_1797396427454.jpg"
+      ],
+      "qcNotes": "가죽 스크래치 없음, 풀세트 구성 완비",
+      "locationBin": "VLT-A1-02",
+      "batchId": "BATCH-2601",
+      "createdAt": "2026-12-14T05:14:19.641Z"
+    },
+    {
+      "id": "UNIT-003",
+      "serialCode": "AT-CE26-0011",
+      "skuId": "SKU-CE-TOTE-OS",
+      "skuCode": "CE-CABA-NAT-OS",
+      "productName": "CELINE 카바스 캔버스 카프스킨 트림 토트백",
+      "state": "RESERVED",
+      "hasDustbag": true,
+      "hasOriginalBox": false,
+      "hasGuaranteeCard": true,
+      "hasExtraTag": true,
+      "qcPhotoUrls": [
+        "/src/assets/images/luxury_qc_dustbag_1797396428953.jpg",
+        "/src/assets/images/luxury_tote_canvas_1797396428872.jpg"
+      ],
+      "qcNotes": "부티크 출고 기준 박스 미포함(더스트백·텍 완비)",
+      "locationBin": "BAG-B2-04",
+      "batchId": "BATCH-2601",
+      "createdAt": "2026-12-14T17:14:19.641Z"
+    },
+    {
+      "id": "UNIT-004",
+      "serialCode": "AT-CE26-0012",
+      "skuId": "SKU-CE-TOTE-OS",
+      "skuCode": "CE-CABA-NAT-OS",
+      "productName": "CELINE 카바스 캔버스 카프스킨 트림 토트백",
+      "state": "IN_STOCK",
+      "hasDustbag": true,
+      "hasOriginalBox": true,
+      "hasGuaranteeCard": true,
+      "hasExtraTag": true,
+      "qcPhotoUrls": [
+        "/src/assets/images/luxury_qc_dustbag_1797396428953.jpg",
+        "/src/assets/images/luxury_tote_canvas_1797396428872.jpg"
+      ],
+      "qcNotes": "스티치 마감 정상, 카프스킨 핸들 이염 없음",
+      "locationBin": "BAG-B2-05",
+      "batchId": "BATCH-2601",
+      "createdAt": "2026-12-14T17:14:19.641Z"
+    },
+    {
+      "id": "UNIT-005",
+      "serialCode": "AT-CE26-0013",
+      "skuId": "SKU-CE-TOTE-OS",
+      "skuCode": "CE-CABA-NAT-OS",
+      "productName": "CELINE 카바스 캔버스 카프스킨 트림 토트백",
+      "state": "IN_STOCK",
+      "hasDustbag": true,
+      "hasOriginalBox": true,
+      "hasGuaranteeCard": true,
+      "hasExtraTag": false,
+      "qcPhotoUrls": [
+        "/src/assets/images/luxury_tote_canvas_1797396428872.jpg"
+      ],
+      "qcNotes": "신규 입고 검수 통과",
+      "locationBin": "BAG-B2-06",
+      "batchId": "BATCH-2602",
+      "createdAt": "2026-12-15T17:14:19.641Z"
+    },
+    {
+      "id": "UNIT-006",
+      "serialCode": "AT-CE26-0014",
+      "skuId": "SKU-CE-TOTE-OS",
+      "skuCode": "CE-CABA-NAT-OS",
+      "productName": "CELINE 카바스 캔버스 카프스킨 트림 토트백",
+      "state": "IN_STOCK",
+      "hasDustbag": true,
+      "hasOriginalBox": true,
+      "hasGuaranteeCard": true,
+      "hasExtraTag": true,
+      "qcPhotoUrls": [
+        "/src/assets/images/luxury_tote_canvas_1797396428872.jpg"
+      ],
+      "qcNotes": "신규 입고 검수 통과",
+      "locationBin": "BAG-B2-07",
+      "batchId": "BATCH-2602",
+      "createdAt": "2026-12-15T17:14:19.641Z"
+    },
+    {
+      "id": "UNIT-007",
+      "serialCode": "AT-CP26-0101",
+      "skuId": "SKU-CP-ACH-38",
+      "skuCode": "CP-ACH-WHT-EU38",
+      "productName": "COMMON PROJECTS 아킬레스 로우 스웨이드 힐탭 스니커즈 화이트",
+      "state": "IN_STOCK",
+      "hasDustbag": true,
+      "hasOriginalBox": true,
+      "hasGuaranteeCard": false,
+      "hasExtraTag": true,
+      "qcPhotoUrls": [
+        "/src/assets/images/luxury_sneakers_white_1797396427747.jpg"
+      ],
+      "qcNotes": "여분 슈레이스 동봉, 좌우 골드 넘버링 대칭 확인",
+      "locationBin": "SH-C1-01",
+      "batchId": "BATCH-2602",
+      "createdAt": "2026-12-15T09:14:19.641Z"
+    },
+    {
+      "id": "UNIT-008",
+      "serialCode": "AT-CP26-0102",
+      "skuId": "SKU-CP-ACH-38",
+      "skuCode": "CP-ACH-WHT-EU38",
+      "productName": "COMMON PROJECTS 아킬레스 로우 스웨이드 힐탭 스니커즈 화이트",
+      "state": "IN_STOCK",
+      "hasDustbag": true,
+      "hasOriginalBox": true,
+      "hasGuaranteeCard": false,
+      "hasExtraTag": true,
+      "qcPhotoUrls": [
+        "/src/assets/images/luxury_sneakers_white_1797396427747.jpg"
+      ],
+      "qcNotes": "박스 모서리 미세 눌림 외 상품 정상",
+      "locationBin": "SH-C1-02",
+      "batchId": "BATCH-2602",
+      "createdAt": "2026-12-15T09:14:19.641Z"
+    },
+    {
+      "id": "UNIT-009",
+      "serialCode": "AT-CP26-0103",
+      "skuId": "SKU-CP-ACH-38",
+      "skuCode": "CP-ACH-WHT-EU38",
+      "productName": "COMMON PROJECTS 아킬레스 로우 스웨이드 힐탭 스니커즈 화이트",
+      "state": "IN_STOCK",
+      "hasDustbag": true,
+      "hasOriginalBox": true,
+      "hasGuaranteeCard": false,
+      "hasExtraTag": true,
+      "qcPhotoUrls": [
+        "/src/assets/images/luxury_sneakers_white_1797396427747.jpg"
+      ],
+      "qcNotes": "정상 검수 완료",
+      "locationBin": "SH-C1-03",
+      "batchId": "BATCH-2602",
+      "createdAt": "2026-12-15T09:14:19.641Z"
+    },
+    {
+      "id": "UNIT-010",
+      "serialCode": "AT-CP26-0201",
+      "skuId": "SKU-CP-ACH-41",
+      "skuCode": "CP-ACH-WHT-EU41",
+      "productName": "COMMON PROJECTS 아킬레스 로우 스웨이드 힐탭 스니커즈 화이트",
+      "state": "IN_STOCK",
+      "hasDustbag": true,
+      "hasOriginalBox": true,
+      "hasGuaranteeCard": false,
+      "hasExtraTag": true,
+      "qcPhotoUrls": [
+        "/src/assets/images/luxury_sneakers_white_1797396427747.jpg"
+      ],
+      "qcNotes": "정상 검수 완료",
+      "locationBin": "SH-C1-08",
+      "batchId": "BATCH-2602",
+      "createdAt": "2026-12-15T09:14:19.641Z"
+    },
+    {
+      "id": "UNIT-011",
+      "serialCode": "AT-MM26-0301",
+      "skuId": "SKU-MM-COAT-40",
+      "skuCode": "MM-MADM-CML-IT40",
+      "productName": "MAX MARA 마담 더블 브레스티드 카멜 울 코트",
+      "state": "IN_STOCK",
+      "hasDustbag": true,
+      "hasOriginalBox": false,
+      "hasGuaranteeCard": true,
+      "hasExtraTag": true,
+      "qcPhotoUrls": [
+        "/src/assets/images/luxury_coat_camel_1797396428072.jpg"
+      ],
+      "qcNotes": "전용 옷걸이 및 가먼트 커버 동봉",
+      "locationBin": "APP-D1-01",
+      "batchId": "BATCH-2602",
+      "createdAt": "2026-12-15T14:14:19.641Z"
+    },
+    {
+      "id": "UNIT-012",
+      "serialCode": "AT-MM26-0302",
+      "skuId": "SKU-MM-COAT-42",
+      "skuCode": "MM-MADM-CML-IT42",
+      "productName": "MAX MARA 마담 더블 브레스티드 카멜 울 코트",
+      "state": "IN_STOCK",
+      "hasDustbag": true,
+      "hasOriginalBox": false,
+      "hasGuaranteeCard": true,
+      "hasExtraTag": true,
+      "qcPhotoUrls": [
+        "/src/assets/images/luxury_coat_camel_1797396428072.jpg"
+      ],
+      "qcNotes": "전용 옷걸이 및 가먼트 커버 동봉",
+      "locationBin": "APP-D1-02",
+      "batchId": "BATCH-2602",
+      "createdAt": "2026-12-15T14:14:19.641Z"
+    },
+    {
+      "id": "UNIT-013",
+      "serialCode": "AT-HM26-0401",
+      "skuId": "SKU-HM-PICO18-OS",
+      "skuCode": "HM-PICO18-ETP-OS",
+      "productName": "HERMÈS 피코탄 락 18 에토프 토고 팔라듐 하드웨어",
+      "state": "RESERVED",
+      "hasDustbag": true,
+      "hasOriginalBox": true,
+      "hasGuaranteeCard": true,
+      "hasExtraTag": true,
+      "qcPhotoUrls": [
+        "/src/assets/images/luxury_qc_dustbag_1797396428953.jpg",
+        "/src/assets/images/luxury_tote_canvas_1797396428872.jpg"
+      ],
+      "qcNotes": "자물쇠·열쇠 2개·오렌지박스·리본·인보이스 사본 완비",
+      "locationBin": "VLT-A1-04",
+      "batchId": "BATCH-2601",
+      "createdAt": "2026-12-15T11:14:19.641Z"
+    },
+    {
+      "id": "UNIT-014",
+      "serialCode": "AT-HM26-0402",
+      "skuId": "SKU-HM-PICO18-OS",
+      "skuCode": "HM-PICO18-ETP-OS",
+      "productName": "HERMÈS 피코탄 락 18 에토프 토고 팔라듐 하드웨어",
+      "state": "IN_STOCK",
+      "hasDustbag": true,
+      "hasOriginalBox": true,
+      "hasGuaranteeCard": true,
+      "hasExtraTag": true,
+      "qcPhotoUrls": [
+        "/src/assets/images/luxury_qc_dustbag_1797396428953.jpg",
+        "/src/assets/images/luxury_tote_canvas_1797396428872.jpg"
+      ],
+      "qcNotes": "보호 비닐 미제거 W각인 정상",
+      "locationBin": "VLT-A1-05",
+      "batchId": "BATCH-2601",
+      "createdAt": "2026-12-15T11:14:19.641Z"
+    },
+    {
+      "id": "UNIT-015",
+      "serialCode": "AT-PR26-0501",
+      "skuId": "SKU-PR-TRENCH-40",
+      "skuCode": "PR-RNLN-BLK-IT40",
+      "productName": "PRADA 리나일론 개버딘 더블 트렌치 코트 블랙",
+      "state": "IN_STOCK",
+      "hasDustbag": true,
+      "hasOriginalBox": false,
+      "hasGuaranteeCard": true,
+      "hasExtraTag": true,
+      "qcPhotoUrls": [
+        "/src/assets/images/luxury_coat_camel_1797396428072.jpg",
+        "/src/assets/images/luxury_qc_dustbag_1797396428953.jpg"
+      ],
+      "qcNotes": "트라이앵글 에나멜 로고 · 벨트 버클 검수 통과",
+      "locationBin": "APP-D2-01",
+      "batchId": "BATCH-2602",
+      "createdAt": "2026-12-15T19:14:19.641Z"
+    },
+    {
+      "id": "UNIT-016",
+      "serialCode": "AT-MU26-0601",
+      "skuId": "SKU-MU-WANDER-OS",
+      "skuCode": "MU-WNDR-BLK-OS",
+      "productName": "MIU MIU 완더 마테라쎄 나파 레더 미니 호보백",
+      "state": "IN_STOCK",
+      "hasDustbag": true,
+      "hasOriginalBox": true,
+      "hasGuaranteeCard": true,
+      "hasExtraTag": true,
+      "qcPhotoUrls": [
+        "/src/assets/images/luxury_bag_hero_1797396427454.jpg",
+        "/src/assets/images/luxury_qc_dustbag_1797396428953.jpg"
+      ],
+      "qcNotes": "마테라쎄 퀼팅 볼륨 정상 · 스트랩 2종 포함",
+      "locationBin": "BAG-B1-02",
+      "batchId": "BATCH-2602",
+      "createdAt": "2026-12-15T20:14:19.641Z"
+    }
+  ],
+  "ledger": [
+    {
+      "id": "LED-9009",
+      "skuId": "SKU-HM-PICO18-OS",
+      "skuCode": "HM-PICO18-ETP-OS",
+      "eventType": "ORDER_RESERVE",
+      "idempotencyKey": "SEED-ORD-20261215-03",
+      "deltaPhysical": 0,
+      "deltaReserved": 1,
+      "deltaAvailable": -1,
+      "beforeAvailable": 2,
+      "afterAvailable": 1,
+      "referenceType": "ORDER",
+      "referenceId": "ORD-261215-003",
+      "actorName": "OMS_LOCK_ENGINE",
+      "memo": "발란 연동 주문 재고 선점 (HERMÈS 피코탄 락 18)",
+      "createdAt": "2026-12-16T02:44:19.641Z"
+    },
+    {
+      "id": "LED-9008",
+      "skuId": "SKU-PR-TRENCH-40",
+      "skuCode": "PR-RNLN-BLK-IT40",
+      "eventType": "INBOUND_CONFIRM",
+      "idempotencyKey": "SEED-INBOUND-PR-2602",
+      "deltaPhysical": 1,
+      "deltaReserved": 0,
+      "deltaAvailable": 1,
+      "beforeAvailable": 0,
+      "afterAvailable": 1,
+      "referenceType": "EXCEL_BATCH",
+      "referenceId": "BATCH-2602",
+      "actorName": "김서연 (MD/소싱팀)",
+      "memo": "PRADA 리나일론 트렌치 IT40 엑셀 자동 입고 및 개체 검수 완료",
+      "createdAt": "2026-12-15T19:14:19.641Z"
+    },
+    {
+      "id": "LED-9007",
+      "skuId": "SKU-MU-WANDER-OS",
+      "skuCode": "MU-WNDR-BLK-OS",
+      "eventType": "INBOUND_CONFIRM",
+      "idempotencyKey": "SEED-INBOUND-MU-2602",
+      "deltaPhysical": 1,
+      "deltaReserved": 0,
+      "deltaAvailable": 1,
+      "beforeAvailable": 0,
+      "afterAvailable": 1,
+      "referenceType": "EXCEL_BATCH",
+      "referenceId": "BATCH-2602",
+      "actorName": "김서연 (MD/소싱팀)",
+      "memo": "MIU MIU 완더 미니 호보백 입고 확정 (가용 1ea)",
+      "createdAt": "2026-12-15T20:14:19.641Z"
+    },
+    {
+      "id": "LED-9006",
+      "skuId": "SKU-HM-PICO18-OS",
+      "skuCode": "HM-PICO18-ETP-OS",
+      "eventType": "INBOUND_CONFIRM",
+      "idempotencyKey": "SEED-INBOUND-HM-2601",
+      "deltaPhysical": 2,
+      "deltaReserved": 0,
+      "deltaAvailable": 2,
+      "beforeAvailable": 0,
+      "afterAvailable": 2,
+      "referenceType": "EXCEL_BATCH",
+      "referenceId": "BATCH-2601",
+      "actorName": "김서연 (MD/소싱팀)",
+      "memo": "파리 부티크 소싱 피코탄 18 에토프 2ea 입고 및 시리얼 각인 등록",
+      "createdAt": "2026-12-15T11:14:19.641Z"
+    },
+    {
+      "id": "LED-9005",
+      "skuId": "SKU-CE-TOTE-OS",
+      "skuCode": "CE-CABA-NAT-OS",
+      "eventType": "RMA_RETURN_RECEIVE",
+      "idempotencyKey": "SEED-RMA-RCV-104",
+      "deltaPhysical": 0,
+      "deltaReserved": 0,
+      "deltaAvailable": 0,
+      "beforeAvailable": 3,
+      "afterAvailable": 3,
+      "referenceType": "RMA",
+      "referenceId": "RMA-2026-0104",
+      "actorName": "박지훈 (물류/창고팀)",
+      "memo": "반품 물류센터 회수 입고 (검수 대기 1ea)",
+      "createdAt": "2026-12-16T04:14:19.641Z"
+    },
+    {
+      "id": "LED-9004",
+      "skuId": "SKU-CH-FLAP-OS",
+      "skuCode": "CH-FLAP-BLK-OS",
+      "eventType": "ORDER_RESERVE",
+      "idempotencyKey": "SEED-ORD-20261215-01",
+      "deltaPhysical": 0,
+      "deltaReserved": 1,
+      "deltaAvailable": -1,
+      "beforeAvailable": 2,
+      "afterAvailable": 1,
+      "referenceType": "ORDER",
+      "referenceId": "ORD-261215-001",
+      "actorName": "OMS_LOCK_ENGINE",
+      "memo": "자사몰 D2C 주문 선점 (ROW FOR UPDATE)",
+      "createdAt": "2026-12-16T03:14:19.641Z"
+    },
+    {
+      "id": "LED-9003",
+      "skuId": "SKU-CP-ACH-41",
+      "skuCode": "CP-ACH-WHT-EU41",
+      "eventType": "RMA_DEFECT_QUARANTINE",
+      "idempotencyKey": "SEED-RMA-INSP-099",
+      "deltaPhysical": 0,
+      "deltaReserved": 0,
+      "deltaAvailable": 0,
+      "beforeAvailable": 1,
+      "afterAvailable": 1,
+      "referenceType": "RMA",
+      "referenceId": "RMA-2026-0099",
+      "actorName": "최유리 (물류/QC팀)",
+      "memo": "RMA 검수 하자·B급 판정 (아웃솔 착화 흔적) -> 가용 재고 복원 제외",
+      "createdAt": "2026-12-15T23:14:19.641Z"
+    },
+    {
+      "id": "LED-9002",
+      "skuId": "SKU-CE-TOTE-OS",
+      "skuCode": "CE-CABA-NAT-OS",
+      "eventType": "ORDER_RESERVE",
+      "idempotencyKey": "SEED-ORD-20261215-02",
+      "deltaPhysical": 0,
+      "deltaReserved": 1,
+      "deltaAvailable": -1,
+      "beforeAvailable": 4,
+      "afterAvailable": 3,
+      "referenceType": "ORDER",
+      "referenceId": "ORD-261215-002",
+      "actorName": "OMS_LOCK_ENGINE",
+      "memo": "KREAM 연동 주문 재고 선점",
+      "createdAt": "2026-12-16T01:14:19.641Z"
+    },
+    {
+      "id": "LED-9001",
+      "skuId": "SKU-CH-FLAP-OS",
+      "skuCode": "CH-FLAP-BLK-OS",
+      "eventType": "INBOUND_CONFIRM",
+      "idempotencyKey": "SEED-INBOUND-BATCH-2601",
+      "deltaPhysical": 2,
+      "deltaReserved": 0,
+      "deltaAvailable": 2,
+      "beforeAvailable": 0,
+      "afterAvailable": 2,
+      "referenceType": "EXCEL_BATCH",
+      "referenceId": "BATCH-2601",
+      "actorName": "김서연 (MD/소싱팀)",
+      "memo": "Antonia Milano PO-2612-01 엑셀 자동 입고 확정",
+      "createdAt": "2026-12-14T05:14:19.641Z"
+    }
+  ],
+  "purchaseOrders": [
+    {
+      "id": "PO-2612-01",
+      "poNumber": "PO-2026-1201",
+      "supplierName": "Antonia Milano",
+      "country": "Italy",
+      "invoiceNumber": "INV-ANT-88412",
+      "currency": "EUR",
+      "fxRate": 1495,
+      "intlShippingFeeKrw": 420000,
+      "customsDutyRatePct": 8,
+      "vatRatePct": 10,
+      "customsBrokerFeeKrw": 55000,
+      "awbTrackingNo": "DHL-9920184712",
+      "status": "RECEIVED",
+      "orderedAt": "2026-12-11T05:14:19.641Z",
+      "items": [
+        {
+          "skuId": "SKU-CH-FLAP-OS",
+          "skuCode": "CH-FLAP-BLK-OS",
+          "productName": "CHANEL 클래식 미디움 플랩백 블랙 금장 램스킨",
+          "orderedQty": 2,
+          "receivedQty": 2,
+          "unitWholesalePrice": 6150,
+          "unitLandedCostKrw": 11420000
+        },
+        {
+          "skuId": "SKU-CE-TOTE-OS",
+          "skuCode": "CE-CABA-NAT-OS",
+          "productName": "CELINE 카바스 캔버스 카프스킨 트림 토트백",
+          "orderedQty": 4,
+          "receivedQty": 4,
+          "unitWholesalePrice": 980,
+          "unitLandedCostKrw": 1840000
+        }
+      ]
+    },
+    {
+      "id": "PO-2612-02",
+      "poNumber": "PO-2026-1208",
+      "supplierName": "LuisaViaRoma B2B",
+      "country": "Italy",
+      "invoiceNumber": "INV-LVR-44109",
+      "currency": "EUR",
+      "fxRate": 1502,
+      "intlShippingFeeKrw": 290000,
+      "customsDutyRatePct": 13,
+      "vatRatePct": 10,
+      "customsBrokerFeeKrw": 45000,
+      "awbTrackingNo": "FEDEX-7728190021",
+      "status": "CUSTOMS_CLEARING",
+      "orderedAt": "2026-12-14T13:14:19.641Z",
+      "items": [
+        {
+          "skuId": "SKU-CP-ACH-38",
+          "skuCode": "CP-ACH-WHT-EU38",
+          "productName": "COMMON PROJECTS 아킬레스 로우 스니커즈 화이트 (EU 38)",
+          "orderedQty": 4,
+          "receivedQty": 0,
+          "unitWholesalePrice": 205,
+          "unitLandedCostKrw": 433416
+        },
+        {
+          "skuId": "SKU-CP-ACH-41",
+          "skuCode": "CP-ACH-WHT-EU41",
+          "productName": "COMMON PROJECTS 아킬레스 로우 스니커즈 화이트 (EU 41)",
+          "orderedQty": 3,
+          "receivedQty": 0,
+          "unitWholesalePrice": 205,
+          "unitLandedCostKrw": 385000
+        }
+      ]
+    },
+    {
+      "id": "PO-2612-03",
+      "poNumber": "PO-2026-1214",
+      "supplierName": "Browns London",
+      "country": "United Kingdom",
+      "invoiceNumber": "INV-BRW-19034",
+      "currency": "GBP",
+      "fxRate": 1760,
+      "intlShippingFeeKrw": 360000,
+      "customsDutyRatePct": 13,
+      "vatRatePct": 10,
+      "customsBrokerFeeKrw": 55000,
+      "awbTrackingNo": "DHL-4481029384",
+      "status": "IN_TRANSIT",
+      "orderedAt": "2026-12-15T11:14:19.641Z",
+      "items": [
+        {
+          "skuId": "SKU-MM-COAT-40",
+          "skuCode": "MM-MADM-CML-IT40",
+          "productName": "MAX MARA 마담 더블 브레스티드 카멜 울 코트 (IT 40)",
+          "orderedQty": 3,
+          "receivedQty": 0,
+          "unitWholesalePrice": 1320,
+          "unitLandedCostKrw": 2980000
+        },
+        {
+          "skuId": "SKU-MM-COAT-42",
+          "skuCode": "MM-MADM-CML-IT42",
+          "productName": "MAX MARA 마담 더블 브레스티드 카멜 울 코트 (IT 42)",
+          "orderedQty": 2,
+          "receivedQty": 0,
+          "unitWholesalePrice": 1320,
+          "unitLandedCostKrw": 2980000
+        }
+      ]
+    }
+  ],
+  "excelTemplates": [
+    {
+      "id": "TPL-ANTONIA",
+      "name": "Antonia Milano 표준 인보이스 시트",
+      "supplierName": "Antonia Milano",
+      "sizeStandard": "EU",
+      "columnMapping": {
+        "skuColumn": "style_sku",
+        "sizeColumn": "eu_size",
+        "qtyColumn": "qty",
+        "priceColumn": "unit_price",
+        "currencyColumn": "currency",
+        "componentsColumn": "components"
+      }
+    },
+    {
+      "id": "TPL-LVR",
+      "name": "LuisaViaRoma B2B Export CSV",
+      "supplierName": "LuisaViaRoma B2B",
+      "sizeStandard": "IT",
+      "columnMapping": {
+        "skuColumn": "vendor_sku",
+        "sizeColumn": "taglia",
+        "qtyColumn": "pezzi",
+        "priceColumn": "prezzo",
+        "currencyColumn": "valuta",
+        "componentsColumn": "accessories"
+      }
+    },
+    {
+      "id": "TPL-BROWNS",
+      "name": "Browns London Packing List",
+      "supplierName": "Browns London",
+      "sizeStandard": "EU",
+      "columnMapping": {
+        "skuColumn": "sku_code",
+        "sizeColumn": "size",
+        "qtyColumn": "quantity",
+        "priceColumn": "cost_gbp",
+        "currencyColumn": "curr",
+        "componentsColumn": "kit_items"
+      }
+    }
+  ],
+  "excelBatches": [
+    {
+      "id": "BATCH-2601",
+      "fileName": "antonia_milano_26ss_lot1.csv",
+      "templateName": "Antonia Milano 표준 인보이스 시트",
+      "totalRows": 6,
+      "validRows": 6,
+      "errorRows": 0,
+      "confirmedBy": "김서연 (MD/소싱팀)",
+      "confirmedAt": "2026-12-14T05:14:19.641Z"
+    },
+    {
+      "id": "BATCH-2602",
+      "fileName": "lvr_footwear_apparel_lot2.csv",
+      "templateName": "LuisaViaRoma B2B Export CSV",
+      "totalRows": 8,
+      "validRows": 7,
+      "errorRows": 1,
+      "confirmedBy": "박지훈 (물류/창고팀)",
+      "confirmedAt": "2026-12-15T14:14:19.641Z"
+    }
+  ],
+  "mediaAssets": [
+    {
+      "id": "MED-01",
+      "productId": "PROD-CH-FLAP",
+      "objectKey": "products/chanel/CH-FLAP-BLK-OS/studio_hero.webp",
+      "cdnUrl": "/src/assets/images/luxury_bag_hero_1797396427454.jpg",
+      "assetType": "STUDIO",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 428910,
+      "uploadedAt": "2026-12-13T05:14:19.641Z"
+    },
+    {
+      "id": "MED-02",
+      "productId": "PROD-CH-FLAP",
+      "objectKey": "products/chanel/CH-FLAP-BLK-OS/qc_components_flatlay.webp",
+      "cdnUrl": "/src/assets/images/luxury_qc_dustbag_1797396428953.jpg",
+      "assetType": "QC_INSPECTION",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 381200,
+      "uploadedAt": "2026-12-14T07:14:19.641Z"
+    },
+    {
+      "id": "MED-03",
+      "productId": "PROD-CE-TOTE",
+      "objectKey": "products/celine/CE-CABA-NAT-OS/studio_hero.webp",
+      "cdnUrl": "/src/assets/images/luxury_tote_canvas_1797396428872.jpg",
+      "assetType": "STUDIO",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 392400,
+      "uploadedAt": "2026-12-14T13:14:19.641Z"
+    },
+    {
+      "id": "MED-04",
+      "productId": "PROD-CP-ACHILLES",
+      "objectKey": "products/common-projects/CP-ACH-WHT/studio_hero.webp",
+      "cdnUrl": "/src/assets/images/luxury_sneakers_white_1797396427747.jpg",
+      "assetType": "STUDIO",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 356110,
+      "uploadedAt": "2026-12-14T23:14:19.641Z"
+    },
+    {
+      "id": "MED-05",
+      "productId": "PROD-MM-MANUELA",
+      "objectKey": "products/max-mara/MM-MADM-CML/studio_hero.webp",
+      "cdnUrl": "/src/assets/images/luxury_coat_camel_1797396428072.jpg",
+      "assetType": "STUDIO",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 441050,
+      "uploadedAt": "2026-12-15T05:14:19.641Z"
+    }
+  ],
+  "detailTemplates": [
+    {
+      "productId": "PROD-CH-FLAP",
+      "categoryType": "BAG",
+      "isPublished": true,
+      "updatedAt": "2026-12-15T19:14:19.641Z",
+      "blocks": [
+        {
+          "id": "PROD-CH-FLAP-BLK-1",
+          "type": "HERO_GUARANTEE",
+          "title": "이탈리아/프랑스 공식 부티크 직바잉 정품 개런티",
+          "enabled": true,
+          "customCopy": "CHANEL 공식 부티크 인보이스 및 세관 정식 통관 필증(수입신고필증)을 보유한 100% 정품입니다. 출고 전 개체별 시리얼 및 구성품 실물 검수 사진을 제공합니다."
+        },
+        {
+          "id": "PROD-CH-FLAP-BLK-2",
+          "type": "SPEC_TABLE",
+          "title": "소재 · 원산지 · 시즌 스펙",
+          "enabled": true,
+          "customCopy": "원산지: France / 시즌: 26SS / 소재: 100% Lambskin Leather · Brushed Gold Hardware"
+        },
+        {
+          "id": "PROD-CH-FLAP-BLK-3",
+          "type": "SIZE_CHART",
+          "title": "카테고리 표준 사이즈 변환표 (EU / IT / US / KR)",
+          "enabled": false,
+          "customCopy": "유럽 부티크 정사이즈 기준이며, 발볼·착화감에 따라 0.5 사이즈 차이가 있을 수 있습니다."
+        },
+        {
+          "id": "PROD-CH-FLAP-BLK-4",
+          "type": "QC_COMPONENTS",
+          "title": "실물 검수 사진 & 구성품 체크리스트",
+          "enabled": true,
+          "customCopy": "더스트백 · 오리지널 박스 · 개런티카드/텍 · 자체 보안 실링태그 검수 완료 후 당일 발송됩니다."
+        },
+        {
+          "id": "PROD-CH-FLAP-BLK-5",
+          "type": "CUSTOMS_POLICY",
+          "title": "관부가세 포함 배송 및 명품 반품/교환 규정",
+          "enabled": true,
+          "customCopy": "표기 금액은 관부가세 전액 포함가이며, 보안 실링태그 제거 또는 착화 흔적 발생 시 반품이 제한됩니다."
+        }
+      ]
+    },
+    {
+      "productId": "PROD-CE-TOTE",
+      "categoryType": "BAG",
+      "isPublished": true,
+      "updatedAt": "2026-12-15T19:14:19.641Z",
+      "blocks": [
+        {
+          "id": "PROD-CE-TOTE-BLK-1",
+          "type": "HERO_GUARANTEE",
+          "title": "이탈리아/프랑스 공식 부티크 직바잉 정품 개런티",
+          "enabled": true,
+          "customCopy": "CELINE 공식 부티크 인보이스 및 세관 정식 통관 필증(수입신고필증)을 보유한 100% 정품입니다. 출고 전 개체별 시리얼 및 구성품 실물 검수 사진을 제공합니다."
+        },
+        {
+          "id": "PROD-CE-TOTE-BLK-2",
+          "type": "SPEC_TABLE",
+          "title": "소재 · 원산지 · 시즌 스펙",
+          "enabled": true,
+          "customCopy": "원산지: Italy / 시즌: 26SS / 소재: Natural Cotton Canvas · Vegetal Calfskin Trim"
+        },
+        {
+          "id": "PROD-CE-TOTE-BLK-3",
+          "type": "SIZE_CHART",
+          "title": "카테고리 표준 사이즈 변환표 (EU / IT / US / KR)",
+          "enabled": false,
+          "customCopy": "유럽 부티크 정사이즈 기준이며, 발볼·착화감에 따라 0.5 사이즈 차이가 있을 수 있습니다."
+        },
+        {
+          "id": "PROD-CE-TOTE-BLK-4",
+          "type": "QC_COMPONENTS",
+          "title": "실물 검수 사진 & 구성품 체크리스트",
+          "enabled": true,
+          "customCopy": "더스트백 · 오리지널 박스 · 개런티카드/텍 · 자체 보안 실링태그 검수 완료 후 당일 발송됩니다."
+        },
+        {
+          "id": "PROD-CE-TOTE-BLK-5",
+          "type": "CUSTOMS_POLICY",
+          "title": "관부가세 포함 배송 및 명품 반품/교환 규정",
+          "enabled": true,
+          "customCopy": "표기 금액은 관부가세 전액 포함가이며, 보안 실링태그 제거 또는 착화 흔적 발생 시 반품이 제한됩니다."
+        }
+      ]
+    },
+    {
+      "productId": "PROD-CP-ACHILLES",
+      "categoryType": "SHOES",
+      "isPublished": true,
+      "updatedAt": "2026-12-15T19:14:19.641Z",
+      "blocks": [
+        {
+          "id": "PROD-CP-ACHILLES-BLK-1",
+          "type": "HERO_GUARANTEE",
+          "title": "이탈리아/프랑스 공식 부티크 직바잉 정품 개런티",
+          "enabled": true,
+          "customCopy": "COMMON PROJECTS 공식 부티크 인보이스 및 세관 정식 통관 필증(수입신고필증)을 보유한 100% 정품입니다. 출고 전 개체별 시리얼 및 구성품 실물 검수 사진을 제공합니다."
+        },
+        {
+          "id": "PROD-CP-ACHILLES-BLK-2",
+          "type": "SPEC_TABLE",
+          "title": "소재 · 원산지 · 시즌 스펙",
+          "enabled": true,
+          "customCopy": "원산지: Italy / 시즌: 26SS / 소재: Full-Grain Italian Nappa Leather · Margom Rubber Sole"
+        },
+        {
+          "id": "PROD-CP-ACHILLES-BLK-3",
+          "type": "SIZE_CHART",
+          "title": "카테고리 표준 사이즈 변환표 (EU / IT / US / KR)",
+          "enabled": true,
+          "customCopy": "유럽 부티크 정사이즈 기준이며, 발볼·착화감에 따라 0.5 사이즈 차이가 있을 수 있습니다."
+        },
+        {
+          "id": "PROD-CP-ACHILLES-BLK-4",
+          "type": "QC_COMPONENTS",
+          "title": "실물 검수 사진 & 구성품 체크리스트",
+          "enabled": true,
+          "customCopy": "더스트백 · 오리지널 박스 · 개런티카드/텍 · 자체 보안 실링태그 검수 완료 후 당일 발송됩니다."
+        },
+        {
+          "id": "PROD-CP-ACHILLES-BLK-5",
+          "type": "CUSTOMS_POLICY",
+          "title": "관부가세 포함 배송 및 명품 반품/교환 규정",
+          "enabled": true,
+          "customCopy": "표기 금액은 관부가세 전액 포함가이며, 보안 실링태그 제거 또는 착화 흔적 발생 시 반품이 제한됩니다."
+        }
+      ]
+    },
+    {
+      "productId": "PROD-MM-MANUELA",
+      "categoryType": "APPAREL",
+      "isPublished": true,
+      "updatedAt": "2026-12-15T19:14:19.641Z",
+      "blocks": [
+        {
+          "id": "PROD-MM-MANUELA-BLK-1",
+          "type": "HERO_GUARANTEE",
+          "title": "이탈리아/프랑스 공식 부티크 직바잉 정품 개런티",
+          "enabled": true,
+          "customCopy": "MAX MARA 공식 부티크 인보이스 및 세관 정식 통관 필증(수입신고필증)을 보유한 100% 정품입니다. 출고 전 개체별 시리얼 및 구성품 실물 검수 사진을 제공합니다."
+        },
+        {
+          "id": "PROD-MM-MANUELA-BLK-2",
+          "type": "SPEC_TABLE",
+          "title": "소재 · 원산지 · 시즌 스펙",
+          "enabled": true,
+          "customCopy": "원산지: Italy / 시즌: 26FW Pre-Order / 소재: 90% Virgin Wool, 10% Cashmere · Silk Lining"
+        },
+        {
+          "id": "PROD-MM-MANUELA-BLK-3",
+          "type": "SIZE_CHART",
+          "title": "카테고리 표준 사이즈 변환표 (EU / IT / US / KR)",
+          "enabled": true,
+          "customCopy": "유럽 부티크 정사이즈 기준이며, 발볼·착화감에 따라 0.5 사이즈 차이가 있을 수 있습니다."
+        },
+        {
+          "id": "PROD-MM-MANUELA-BLK-4",
+          "type": "QC_COMPONENTS",
+          "title": "실물 검수 사진 & 구성품 체크리스트",
+          "enabled": true,
+          "customCopy": "더스트백 · 오리지널 박스 · 개런티카드/텍 · 자체 보안 실링태그 검수 완료 후 당일 발송됩니다."
+        },
+        {
+          "id": "PROD-MM-MANUELA-BLK-5",
+          "type": "CUSTOMS_POLICY",
+          "title": "관부가세 포함 배송 및 명품 반품/교환 규정",
+          "enabled": true,
+          "customCopy": "표기 금액은 관부가세 전액 포함가이며, 보안 실링태그 제거 또는 착화 흔적 발생 시 반품이 제한됩니다."
+        }
+      ]
+    },
+    {
+      "productId": "PROD-HM-PICOTIN",
+      "categoryType": "BAG",
+      "isPublished": true,
+      "updatedAt": "2026-12-15T19:14:19.641Z",
+      "blocks": [
+        {
+          "id": "PROD-HM-PICOTIN-BLK-1",
+          "type": "HERO_GUARANTEE",
+          "title": "이탈리아/프랑스 공식 부티크 직바잉 정품 개런티",
+          "enabled": true,
+          "customCopy": "HERMÈS 공식 부티크 인보이스 및 세관 정식 통관 필증(수입신고필증)을 보유한 100% 정품입니다. 출고 전 개체별 시리얼 및 구성품 실물 검수 사진을 제공합니다."
+        },
+        {
+          "id": "PROD-HM-PICOTIN-BLK-2",
+          "type": "SPEC_TABLE",
+          "title": "소재 · 원산지 · 시즌 스펙",
+          "enabled": true,
+          "customCopy": "원산지: France / 시즌: 26SS Boutique / 소재: 100% Taurillon Clemence Leather · Palladium Hardware"
+        },
+        {
+          "id": "PROD-HM-PICOTIN-BLK-3",
+          "type": "SIZE_CHART",
+          "title": "카테고리 표준 사이즈 변환표 (EU / IT / US / KR)",
+          "enabled": false,
+          "customCopy": "유럽 부티크 정사이즈 기준이며, 발볼·착화감에 따라 0.5 사이즈 차이가 있을 수 있습니다."
+        },
+        {
+          "id": "PROD-HM-PICOTIN-BLK-4",
+          "type": "QC_COMPONENTS",
+          "title": "실물 검수 사진 & 구성품 체크리스트",
+          "enabled": true,
+          "customCopy": "더스트백 · 오리지널 박스 · 개런티카드/텍 · 자체 보안 실링태그 검수 완료 후 당일 발송됩니다."
+        },
+        {
+          "id": "PROD-HM-PICOTIN-BLK-5",
+          "type": "CUSTOMS_POLICY",
+          "title": "관부가세 포함 배송 및 명품 반품/교환 규정",
+          "enabled": true,
+          "customCopy": "표기 금액은 관부가세 전액 포함가이며, 보안 실링태그 제거 또는 착화 흔적 발생 시 반품이 제한됩니다."
+        }
+      ]
+    },
+    {
+      "productId": "PROD-PR-GABARDINE",
+      "categoryType": "APPAREL",
+      "isPublished": true,
+      "updatedAt": "2026-12-15T19:14:19.641Z",
+      "blocks": [
+        {
+          "id": "PROD-PR-GABARDINE-BLK-1",
+          "type": "HERO_GUARANTEE",
+          "title": "이탈리아/프랑스 공식 부티크 직바잉 정품 개런티",
+          "enabled": true,
+          "customCopy": "PRADA 공식 부티크 인보이스 및 세관 정식 통관 필증(수입신고필증)을 보유한 100% 정품입니다. 출고 전 개체별 시리얼 및 구성품 실물 검수 사진을 제공합니다."
+        },
+        {
+          "id": "PROD-PR-GABARDINE-BLK-2",
+          "type": "SPEC_TABLE",
+          "title": "소재 · 원산지 · 시즌 스펙",
+          "enabled": true,
+          "customCopy": "원산지: Italy / 시즌: 26SS / 소재: 100% Recycled Polyamide Re-Nylon · Enameled Triangle Logo"
+        },
+        {
+          "id": "PROD-PR-GABARDINE-BLK-3",
+          "type": "SIZE_CHART",
+          "title": "카테고리 표준 사이즈 변환표 (EU / IT / US / KR)",
+          "enabled": true,
+          "customCopy": "유럽 부티크 정사이즈 기준이며, 발볼·착화감에 따라 0.5 사이즈 차이가 있을 수 있습니다."
+        },
+        {
+          "id": "PROD-PR-GABARDINE-BLK-4",
+          "type": "QC_COMPONENTS",
+          "title": "실물 검수 사진 & 구성품 체크리스트",
+          "enabled": true,
+          "customCopy": "더스트백 · 오리지널 박스 · 개런티카드/텍 · 자체 보안 실링태그 검수 완료 후 당일 발송됩니다."
+        },
+        {
+          "id": "PROD-PR-GABARDINE-BLK-5",
+          "type": "CUSTOMS_POLICY",
+          "title": "관부가세 포함 배송 및 명품 반품/교환 규정",
+          "enabled": true,
+          "customCopy": "표기 금액은 관부가세 전액 포함가이며, 보안 실링태그 제거 또는 착화 흔적 발생 시 반품이 제한됩니다."
+        }
+      ]
+    },
+    {
+      "productId": "PROD-MU-WANDER",
+      "categoryType": "BAG",
+      "isPublished": true,
+      "updatedAt": "2026-12-15T19:14:19.641Z",
+      "blocks": [
+        {
+          "id": "PROD-MU-WANDER-BLK-1",
+          "type": "HERO_GUARANTEE",
+          "title": "이탈리아/프랑스 공식 부티크 직바잉 정품 개런티",
+          "enabled": true,
+          "customCopy": "MIU MIU 공식 부티크 인보이스 및 세관 정식 통관 필증(수입신고필증)을 보유한 100% 정품입니다. 출고 전 개체별 시리얼 및 구성품 실물 검수 사진을 제공합니다."
+        },
+        {
+          "id": "PROD-MU-WANDER-BLK-2",
+          "type": "SPEC_TABLE",
+          "title": "소재 · 원산지 · 시즌 스펙",
+          "enabled": true,
+          "customCopy": "원산지: Italy / 시즌: 26SS / 소재: 100% Matelassé Nappa Leather · Gold-Tone Hardware"
+        },
+        {
+          "id": "PROD-MU-WANDER-BLK-3",
+          "type": "SIZE_CHART",
+          "title": "카테고리 표준 사이즈 변환표 (EU / IT / US / KR)",
+          "enabled": false,
+          "customCopy": "유럽 부티크 정사이즈 기준이며, 발볼·착화감에 따라 0.5 사이즈 차이가 있을 수 있습니다."
+        },
+        {
+          "id": "PROD-MU-WANDER-BLK-4",
+          "type": "QC_COMPONENTS",
+          "title": "실물 검수 사진 & 구성품 체크리스트",
+          "enabled": true,
+          "customCopy": "더스트백 · 오리지널 박스 · 개런티카드/텍 · 자체 보안 실링태그 검수 완료 후 당일 발송됩니다."
+        },
+        {
+          "id": "PROD-MU-WANDER-BLK-5",
+          "type": "CUSTOMS_POLICY",
+          "title": "관부가세 포함 배송 및 명품 반품/교환 규정",
+          "enabled": true,
+          "customCopy": "표기 금액은 관부가세 전액 포함가이며, 보안 실링태그 제거 또는 착화 흔적 발생 시 반품이 제한됩니다."
+        }
+      ]
+    }
+  ],
+  "channelRules": [
+    {
+      "channelCode": "D2C",
+      "channelName": "자사몰 (ATELIER D2C)",
+      "commissionRatePct": 0,
+      "pgFeeRatePct": 3.2,
+      "targetMarginPct": 19,
+      "fxBufferPct": 1.5
+    },
+    {
+      "channelCode": "KREAM",
+      "channelName": "KREAM (크림)",
+      "commissionRatePct": 8.5,
+      "pgFeeRatePct": 0,
+      "targetMarginPct": 16,
+      "fxBufferPct": 1.5
+    },
+    {
+      "channelCode": "MUSTIT",
+      "channelName": "MUSTIT (머스트잇)",
+      "commissionRatePct": 12,
+      "pgFeeRatePct": 0,
+      "targetMarginPct": 16,
+      "fxBufferPct": 2
+    },
+    {
+      "channelCode": "TRENBE",
+      "channelName": "TRENBE (트렌비)",
+      "commissionRatePct": 11.5,
+      "pgFeeRatePct": 0,
+      "targetMarginPct": 16,
+      "fxBufferPct": 2
+    },
+    {
+      "channelCode": "BALAAN",
+      "channelName": "BALAAN (발란)",
+      "commissionRatePct": 13,
+      "pgFeeRatePct": 0,
+      "targetMarginPct": 15,
+      "fxBufferPct": 2
+    }
+  ],
+  "channelListings": [
+    {
+      "id": "LST-SKU-CH-FLAP-OS-D2C",
+      "productId": "PROD-CH-FLAP",
+      "skuId": "SKU-CH-FLAP-OS",
+      "channelCode": "D2C",
+      "commissionRatePct": 0,
+      "targetMarginPct": 19,
+      "listedPriceKrw": 14899000,
+      "expectedNetMarginKrw": 3002232,
+      "expectedNetMarginPct": 20.2,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-CH-FLAP-OS-KREAM",
+      "productId": "PROD-CH-FLAP",
+      "skuId": "SKU-CH-FLAP-OS",
+      "channelCode": "KREAM",
+      "commissionRatePct": 8.5,
+      "targetMarginPct": 16,
+      "listedPriceKrw": 15353000,
+      "expectedNetMarginKrw": 2627995,
+      "expectedNetMarginPct": 17.1,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-CH-FLAP-OS-MUSTIT",
+      "productId": "PROD-CH-FLAP",
+      "skuId": "SKU-CH-FLAP-OS",
+      "channelCode": "MUSTIT",
+      "commissionRatePct": 12,
+      "targetMarginPct": 16,
+      "listedPriceKrw": 16178000,
+      "expectedNetMarginKrw": 2816640,
+      "expectedNetMarginPct": 17.4,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-CH-FLAP-OS-TRENBE",
+      "productId": "PROD-CH-FLAP",
+      "skuId": "SKU-CH-FLAP-OS",
+      "channelCode": "TRENBE",
+      "commissionRatePct": 11.5,
+      "targetMarginPct": 16,
+      "listedPriceKrw": 16067000,
+      "expectedNetMarginKrw": 2799295,
+      "expectedNetMarginPct": 17.4,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-CH-FLAP-OS-BALAAN",
+      "productId": "PROD-CH-FLAP",
+      "skuId": "SKU-CH-FLAP-OS",
+      "channelCode": "BALAAN",
+      "commissionRatePct": 13,
+      "targetMarginPct": 15,
+      "listedPriceKrw": 16178000,
+      "expectedNetMarginKrw": 2654860,
+      "expectedNetMarginPct": 16.4,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-CE-TOTE-OS-D2C",
+      "productId": "PROD-CE-TOTE",
+      "skuId": "SKU-CE-TOTE-OS",
+      "channelCode": "D2C",
+      "commissionRatePct": 0,
+      "targetMarginPct": 19,
+      "listedPriceKrw": 2401000,
+      "expectedNetMarginKrw": 484168,
+      "expectedNetMarginPct": 20.2,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-CE-TOTE-OS-KREAM",
+      "productId": "PROD-CE-TOTE",
+      "skuId": "SKU-CE-TOTE-OS",
+      "channelCode": "KREAM",
+      "commissionRatePct": 8.5,
+      "targetMarginPct": 16,
+      "listedPriceKrw": 2474000,
+      "expectedNetMarginKrw": 423710,
+      "expectedNetMarginPct": 17.1,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-CE-TOTE-OS-MUSTIT",
+      "productId": "PROD-CE-TOTE",
+      "skuId": "SKU-CE-TOTE-OS",
+      "channelCode": "MUSTIT",
+      "commissionRatePct": 12,
+      "targetMarginPct": 16,
+      "listedPriceKrw": 2607000,
+      "expectedNetMarginKrw": 454160,
+      "expectedNetMarginPct": 17.4,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-CE-TOTE-OS-TRENBE",
+      "productId": "PROD-CE-TOTE",
+      "skuId": "SKU-CE-TOTE-OS",
+      "channelCode": "TRENBE",
+      "commissionRatePct": 11.5,
+      "targetMarginPct": 16,
+      "listedPriceKrw": 2589000,
+      "expectedNetMarginKrw": 451265,
+      "expectedNetMarginPct": 17.4,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-CE-TOTE-OS-BALAAN",
+      "productId": "PROD-CE-TOTE",
+      "skuId": "SKU-CE-TOTE-OS",
+      "channelCode": "BALAAN",
+      "commissionRatePct": 13,
+      "targetMarginPct": 15,
+      "listedPriceKrw": 2607000,
+      "expectedNetMarginKrw": 428090,
+      "expectedNetMarginPct": 16.4,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-CP-ACH-38-D2C",
+      "productId": "PROD-CP-ACHILLES",
+      "skuId": "SKU-CP-ACH-38",
+      "channelCode": "D2C",
+      "commissionRatePct": 0,
+      "targetMarginPct": 19,
+      "listedPriceKrw": 502000,
+      "expectedNetMarginKrw": 100936,
+      "expectedNetMarginPct": 20.1,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-CP-ACH-38-KREAM",
+      "productId": "PROD-CP-ACHILLES",
+      "skuId": "SKU-CP-ACH-38",
+      "channelCode": "KREAM",
+      "commissionRatePct": 8.5,
+      "targetMarginPct": 16,
+      "listedPriceKrw": 518000,
+      "expectedNetMarginKrw": 88970,
+      "expectedNetMarginPct": 17.2,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-CP-ACH-38-MUSTIT",
+      "productId": "PROD-CP-ACHILLES",
+      "skuId": "SKU-CP-ACH-38",
+      "channelCode": "MUSTIT",
+      "commissionRatePct": 12,
+      "targetMarginPct": 16,
+      "listedPriceKrw": 545000,
+      "expectedNetMarginKrw": 94600,
+      "expectedNetMarginPct": 17.4,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-CP-ACH-38-TRENBE",
+      "productId": "PROD-CP-ACHILLES",
+      "skuId": "SKU-CP-ACH-38",
+      "channelCode": "TRENBE",
+      "commissionRatePct": 11.5,
+      "targetMarginPct": 16,
+      "listedPriceKrw": 542000,
+      "expectedNetMarginKrw": 94670,
+      "expectedNetMarginPct": 17.5,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-CP-ACH-38-BALAAN",
+      "productId": "PROD-CP-ACHILLES",
+      "skuId": "SKU-CP-ACH-38",
+      "channelCode": "BALAAN",
+      "commissionRatePct": 13,
+      "targetMarginPct": 15,
+      "listedPriceKrw": 545000,
+      "expectedNetMarginKrw": 89150,
+      "expectedNetMarginPct": 16.4,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-CP-ACH-41-D2C",
+      "productId": "PROD-CP-ACHILLES",
+      "skuId": "SKU-CP-ACH-41",
+      "channelCode": "D2C",
+      "commissionRatePct": 0,
+      "targetMarginPct": 19,
+      "listedPriceKrw": 502000,
+      "expectedNetMarginKrw": 100936,
+      "expectedNetMarginPct": 20.1,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-CP-ACH-41-KREAM",
+      "productId": "PROD-CP-ACHILLES",
+      "skuId": "SKU-CP-ACH-41",
+      "channelCode": "KREAM",
+      "commissionRatePct": 8.5,
+      "targetMarginPct": 16,
+      "listedPriceKrw": 518000,
+      "expectedNetMarginKrw": 88970,
+      "expectedNetMarginPct": 17.2,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-CP-ACH-41-MUSTIT",
+      "productId": "PROD-CP-ACHILLES",
+      "skuId": "SKU-CP-ACH-41",
+      "channelCode": "MUSTIT",
+      "commissionRatePct": 12,
+      "targetMarginPct": 16,
+      "listedPriceKrw": 545000,
+      "expectedNetMarginKrw": 94600,
+      "expectedNetMarginPct": 17.4,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-CP-ACH-41-TRENBE",
+      "productId": "PROD-CP-ACHILLES",
+      "skuId": "SKU-CP-ACH-41",
+      "channelCode": "TRENBE",
+      "commissionRatePct": 11.5,
+      "targetMarginPct": 16,
+      "listedPriceKrw": 542000,
+      "expectedNetMarginKrw": 94670,
+      "expectedNetMarginPct": 17.5,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-CP-ACH-41-BALAAN",
+      "productId": "PROD-CP-ACHILLES",
+      "skuId": "SKU-CP-ACH-41",
+      "channelCode": "BALAAN",
+      "commissionRatePct": 13,
+      "targetMarginPct": 15,
+      "listedPriceKrw": 545000,
+      "expectedNetMarginKrw": 89150,
+      "expectedNetMarginPct": 16.4,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-MM-COAT-40-D2C",
+      "productId": "PROD-MM-MANUELA",
+      "skuId": "SKU-MM-COAT-40",
+      "channelCode": "D2C",
+      "commissionRatePct": 0,
+      "targetMarginPct": 19,
+      "listedPriceKrw": 3888000,
+      "expectedNetMarginKrw": 783584,
+      "expectedNetMarginPct": 20.2,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-MM-COAT-40-KREAM",
+      "productId": "PROD-MM-MANUELA",
+      "skuId": "SKU-MM-COAT-40",
+      "channelCode": "KREAM",
+      "commissionRatePct": 8.5,
+      "targetMarginPct": 16,
+      "listedPriceKrw": 4006000,
+      "expectedNetMarginKrw": 685490,
+      "expectedNetMarginPct": 17.1,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-MM-COAT-40-MUSTIT",
+      "productId": "PROD-MM-MANUELA",
+      "skuId": "SKU-MM-COAT-40",
+      "channelCode": "MUSTIT",
+      "commissionRatePct": 12,
+      "targetMarginPct": 16,
+      "listedPriceKrw": 4222000,
+      "expectedNetMarginKrw": 735360,
+      "expectedNetMarginPct": 17.4,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-MM-COAT-40-TRENBE",
+      "productId": "PROD-MM-MANUELA",
+      "skuId": "SKU-MM-COAT-40",
+      "channelCode": "TRENBE",
+      "commissionRatePct": 11.5,
+      "targetMarginPct": 16,
+      "listedPriceKrw": 4193000,
+      "expectedNetMarginKrw": 730805,
+      "expectedNetMarginPct": 17.4,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-MM-COAT-40-BALAAN",
+      "productId": "PROD-MM-MANUELA",
+      "skuId": "SKU-MM-COAT-40",
+      "channelCode": "BALAAN",
+      "commissionRatePct": 13,
+      "targetMarginPct": 15,
+      "listedPriceKrw": 4222000,
+      "expectedNetMarginKrw": 693140,
+      "expectedNetMarginPct": 16.4,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-MM-COAT-42-D2C",
+      "productId": "PROD-MM-MANUELA",
+      "skuId": "SKU-MM-COAT-42",
+      "channelCode": "D2C",
+      "commissionRatePct": 0,
+      "targetMarginPct": 19,
+      "listedPriceKrw": 3888000,
+      "expectedNetMarginKrw": 783584,
+      "expectedNetMarginPct": 20.2,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-MM-COAT-42-KREAM",
+      "productId": "PROD-MM-MANUELA",
+      "skuId": "SKU-MM-COAT-42",
+      "channelCode": "KREAM",
+      "commissionRatePct": 8.5,
+      "targetMarginPct": 16,
+      "listedPriceKrw": 4006000,
+      "expectedNetMarginKrw": 685490,
+      "expectedNetMarginPct": 17.1,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-MM-COAT-42-MUSTIT",
+      "productId": "PROD-MM-MANUELA",
+      "skuId": "SKU-MM-COAT-42",
+      "channelCode": "MUSTIT",
+      "commissionRatePct": 12,
+      "targetMarginPct": 16,
+      "listedPriceKrw": 4222000,
+      "expectedNetMarginKrw": 735360,
+      "expectedNetMarginPct": 17.4,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-MM-COAT-42-TRENBE",
+      "productId": "PROD-MM-MANUELA",
+      "skuId": "SKU-MM-COAT-42",
+      "channelCode": "TRENBE",
+      "commissionRatePct": 11.5,
+      "targetMarginPct": 16,
+      "listedPriceKrw": 4193000,
+      "expectedNetMarginKrw": 730805,
+      "expectedNetMarginPct": 17.4,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-MM-COAT-42-BALAAN",
+      "productId": "PROD-MM-MANUELA",
+      "skuId": "SKU-MM-COAT-42",
+      "channelCode": "BALAAN",
+      "commissionRatePct": 13,
+      "targetMarginPct": 15,
+      "listedPriceKrw": 4222000,
+      "expectedNetMarginKrw": 693140,
+      "expectedNetMarginPct": 16.4,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-HM-PICO18-OS-D2C",
+      "productId": "PROD-HM-PICOTIN",
+      "skuId": "SKU-HM-PICO18-OS",
+      "channelCode": "D2C",
+      "commissionRatePct": 0,
+      "targetMarginPct": 19,
+      "listedPriceKrw": 6849000,
+      "expectedNetMarginKrw": 1379832,
+      "expectedNetMarginPct": 20.1,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-HM-PICO18-OS-KREAM",
+      "productId": "PROD-HM-PICOTIN",
+      "skuId": "SKU-HM-PICO18-OS",
+      "channelCode": "KREAM",
+      "commissionRatePct": 8.5,
+      "targetMarginPct": 16,
+      "listedPriceKrw": 7058000,
+      "expectedNetMarginKrw": 1208070,
+      "expectedNetMarginPct": 17.1,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-HM-PICO18-OS-MUSTIT",
+      "productId": "PROD-HM-PICOTIN",
+      "skuId": "SKU-HM-PICO18-OS",
+      "channelCode": "MUSTIT",
+      "commissionRatePct": 12,
+      "targetMarginPct": 16,
+      "listedPriceKrw": 7438000,
+      "expectedNetMarginKrw": 1295440,
+      "expectedNetMarginPct": 17.4,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-HM-PICO18-OS-TRENBE",
+      "productId": "PROD-HM-PICOTIN",
+      "skuId": "SKU-HM-PICO18-OS",
+      "channelCode": "TRENBE",
+      "commissionRatePct": 11.5,
+      "targetMarginPct": 16,
+      "listedPriceKrw": 7386000,
+      "expectedNetMarginKrw": 1286610,
+      "expectedNetMarginPct": 17.4,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-HM-PICO18-OS-BALAAN",
+      "productId": "PROD-HM-PICOTIN",
+      "skuId": "SKU-HM-PICO18-OS",
+      "channelCode": "BALAAN",
+      "commissionRatePct": 13,
+      "targetMarginPct": 15,
+      "listedPriceKrw": 7438000,
+      "expectedNetMarginKrw": 1221060,
+      "expectedNetMarginPct": 16.4,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-PR-TRENCH-40-D2C",
+      "productId": "PROD-PR-GABARDINE",
+      "skuId": "SKU-PR-TRENCH-40",
+      "channelCode": "D2C",
+      "commissionRatePct": 0,
+      "targetMarginPct": 19,
+      "listedPriceKrw": 3444000,
+      "expectedNetMarginKrw": 693792,
+      "expectedNetMarginPct": 20.1,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-PR-TRENCH-40-KREAM",
+      "productId": "PROD-PR-GABARDINE",
+      "skuId": "SKU-PR-TRENCH-40",
+      "channelCode": "KREAM",
+      "commissionRatePct": 8.5,
+      "targetMarginPct": 16,
+      "listedPriceKrw": 3549000,
+      "expectedNetMarginKrw": 607335,
+      "expectedNetMarginPct": 17.1,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-PR-TRENCH-40-MUSTIT",
+      "productId": "PROD-PR-GABARDINE",
+      "skuId": "SKU-PR-TRENCH-40",
+      "channelCode": "MUSTIT",
+      "commissionRatePct": 12,
+      "targetMarginPct": 16,
+      "listedPriceKrw": 3740000,
+      "expectedNetMarginKrw": 651200,
+      "expectedNetMarginPct": 17.4,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-PR-TRENCH-40-TRENBE",
+      "productId": "PROD-PR-GABARDINE",
+      "skuId": "SKU-PR-TRENCH-40",
+      "channelCode": "TRENBE",
+      "commissionRatePct": 11.5,
+      "targetMarginPct": 16,
+      "listedPriceKrw": 3714000,
+      "expectedNetMarginKrw": 646890,
+      "expectedNetMarginPct": 17.4,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-PR-TRENCH-40-BALAAN",
+      "productId": "PROD-PR-GABARDINE",
+      "skuId": "SKU-PR-TRENCH-40",
+      "channelCode": "BALAAN",
+      "commissionRatePct": 13,
+      "targetMarginPct": 15,
+      "listedPriceKrw": 3740000,
+      "expectedNetMarginKrw": 613800,
+      "expectedNetMarginPct": 16.4,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-MU-WANDER-OS-D2C",
+      "productId": "PROD-MU-WANDER",
+      "skuId": "SKU-MU-WANDER-OS",
+      "channelCode": "D2C",
+      "commissionRatePct": 0,
+      "targetMarginPct": 19,
+      "listedPriceKrw": 2766000,
+      "expectedNetMarginKrw": 557488,
+      "expectedNetMarginPct": 20.2,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-MU-WANDER-OS-KREAM",
+      "productId": "PROD-MU-WANDER",
+      "skuId": "SKU-MU-WANDER-OS",
+      "channelCode": "KREAM",
+      "commissionRatePct": 8.5,
+      "targetMarginPct": 16,
+      "listedPriceKrw": 2850000,
+      "expectedNetMarginKrw": 487750,
+      "expectedNetMarginPct": 17.1,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-MU-WANDER-OS-MUSTIT",
+      "productId": "PROD-MU-WANDER",
+      "skuId": "SKU-MU-WANDER-OS",
+      "channelCode": "MUSTIT",
+      "commissionRatePct": 12,
+      "targetMarginPct": 16,
+      "listedPriceKrw": 3003000,
+      "expectedNetMarginKrw": 522640,
+      "expectedNetMarginPct": 17.4,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-MU-WANDER-OS-TRENBE",
+      "productId": "PROD-MU-WANDER",
+      "skuId": "SKU-MU-WANDER-OS",
+      "channelCode": "TRENBE",
+      "commissionRatePct": 11.5,
+      "targetMarginPct": 16,
+      "listedPriceKrw": 2983000,
+      "expectedNetMarginKrw": 519955,
+      "expectedNetMarginPct": 17.4,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "LST-SKU-MU-WANDER-OS-BALAAN",
+      "productId": "PROD-MU-WANDER",
+      "skuId": "SKU-MU-WANDER-OS",
+      "channelCode": "BALAAN",
+      "commissionRatePct": 13,
+      "targetMarginPct": 15,
+      "listedPriceKrw": 3003000,
+      "expectedNetMarginKrw": 492610,
+      "expectedNetMarginPct": 16.4,
+      "isActive": true,
+      "lastSyncedAt": "2026-12-16T02:14:19.641Z"
+    }
+  ],
+  "channelSnapshots": [
+    {
+      "id": "SNP-SKU-CH-FLAP-OS-D2C",
+      "skuId": "SKU-CH-FLAP-OS",
+      "skuCode": "CH-FLAP-BLK-OS",
+      "productName": "CHANEL 클래식 미디움 플랩백 블랙 금장 램스킨",
+      "channelCode": "D2C",
+      "reportedQty": 1,
+      "ledgerAvailableQty": 1,
+      "isMismatched": false,
+      "lastCheckedAt": "2026-12-16T04:14:19.641Z"
+    },
+    {
+      "id": "SNP-SKU-CH-FLAP-OS-KREAM",
+      "skuId": "SKU-CH-FLAP-OS",
+      "skuCode": "CH-FLAP-BLK-OS",
+      "productName": "CHANEL 클래식 미디움 플랩백 블랙 금장 램스킨",
+      "channelCode": "KREAM",
+      "reportedQty": 2,
+      "ledgerAvailableQty": 1,
+      "isMismatched": true,
+      "lastCheckedAt": "2026-12-16T04:14:19.641Z"
+    },
+    {
+      "id": "SNP-SKU-CH-FLAP-OS-MUSTIT",
+      "skuId": "SKU-CH-FLAP-OS",
+      "skuCode": "CH-FLAP-BLK-OS",
+      "productName": "CHANEL 클래식 미디움 플랩백 블랙 금장 램스킨",
+      "channelCode": "MUSTIT",
+      "reportedQty": 1,
+      "ledgerAvailableQty": 1,
+      "isMismatched": false,
+      "lastCheckedAt": "2026-12-16T04:14:19.641Z"
+    },
+    {
+      "id": "SNP-SKU-CH-FLAP-OS-TRENBE",
+      "skuId": "SKU-CH-FLAP-OS",
+      "skuCode": "CH-FLAP-BLK-OS",
+      "productName": "CHANEL 클래식 미디움 플랩백 블랙 금장 램스킨",
+      "channelCode": "TRENBE",
+      "reportedQty": 1,
+      "ledgerAvailableQty": 1,
+      "isMismatched": false,
+      "lastCheckedAt": "2026-12-16T04:14:19.641Z"
+    },
+    {
+      "id": "SNP-SKU-CE-TOTE-OS-D2C",
+      "skuId": "SKU-CE-TOTE-OS",
+      "skuCode": "CE-CABA-NAT-OS",
+      "productName": "CELINE 카바스 캔버스 카프스킨 트림 토트백",
+      "channelCode": "D2C",
+      "reportedQty": 3,
+      "ledgerAvailableQty": 3,
+      "isMismatched": false,
+      "lastCheckedAt": "2026-12-16T04:14:19.641Z"
+    },
+    {
+      "id": "SNP-SKU-CE-TOTE-OS-KREAM",
+      "skuId": "SKU-CE-TOTE-OS",
+      "skuCode": "CE-CABA-NAT-OS",
+      "productName": "CELINE 카바스 캔버스 카프스킨 트림 토트백",
+      "channelCode": "KREAM",
+      "reportedQty": 3,
+      "ledgerAvailableQty": 3,
+      "isMismatched": false,
+      "lastCheckedAt": "2026-12-16T04:14:19.641Z"
+    },
+    {
+      "id": "SNP-SKU-CE-TOTE-OS-MUSTIT",
+      "skuId": "SKU-CE-TOTE-OS",
+      "skuCode": "CE-CABA-NAT-OS",
+      "productName": "CELINE 카바스 캔버스 카프스킨 트림 토트백",
+      "channelCode": "MUSTIT",
+      "reportedQty": 0,
+      "ledgerAvailableQty": 3,
+      "isMismatched": true,
+      "lastCheckedAt": "2026-12-16T04:14:19.641Z"
+    },
+    {
+      "id": "SNP-SKU-CE-TOTE-OS-TRENBE",
+      "skuId": "SKU-CE-TOTE-OS",
+      "skuCode": "CE-CABA-NAT-OS",
+      "productName": "CELINE 카바스 캔버스 카프스킨 트림 토트백",
+      "channelCode": "TRENBE",
+      "reportedQty": 3,
+      "ledgerAvailableQty": 3,
+      "isMismatched": false,
+      "lastCheckedAt": "2026-12-16T04:14:19.641Z"
+    },
+    {
+      "id": "SNP-SKU-CP-ACH-38-D2C",
+      "skuId": "SKU-CP-ACH-38",
+      "skuCode": "CP-ACH-WHT-EU38",
+      "productName": "COMMON PROJECTS 아킬레스 로우 스웨이드 힐탭 스니커즈 화이트",
+      "channelCode": "D2C",
+      "reportedQty": 3,
+      "ledgerAvailableQty": 3,
+      "isMismatched": false,
+      "lastCheckedAt": "2026-12-16T04:14:19.641Z"
+    },
+    {
+      "id": "SNP-SKU-CP-ACH-38-KREAM",
+      "skuId": "SKU-CP-ACH-38",
+      "skuCode": "CP-ACH-WHT-EU38",
+      "productName": "COMMON PROJECTS 아킬레스 로우 스웨이드 힐탭 스니커즈 화이트",
+      "channelCode": "KREAM",
+      "reportedQty": 3,
+      "ledgerAvailableQty": 3,
+      "isMismatched": false,
+      "lastCheckedAt": "2026-12-16T04:14:19.641Z"
+    },
+    {
+      "id": "SNP-SKU-CP-ACH-38-MUSTIT",
+      "skuId": "SKU-CP-ACH-38",
+      "skuCode": "CP-ACH-WHT-EU38",
+      "productName": "COMMON PROJECTS 아킬레스 로우 스웨이드 힐탭 스니커즈 화이트",
+      "channelCode": "MUSTIT",
+      "reportedQty": 3,
+      "ledgerAvailableQty": 3,
+      "isMismatched": false,
+      "lastCheckedAt": "2026-12-16T04:14:19.641Z"
+    },
+    {
+      "id": "SNP-SKU-CP-ACH-38-TRENBE",
+      "skuId": "SKU-CP-ACH-38",
+      "skuCode": "CP-ACH-WHT-EU38",
+      "productName": "COMMON PROJECTS 아킬레스 로우 스웨이드 힐탭 스니커즈 화이트",
+      "channelCode": "TRENBE",
+      "reportedQty": 3,
+      "ledgerAvailableQty": 3,
+      "isMismatched": false,
+      "lastCheckedAt": "2026-12-16T04:14:19.641Z"
+    },
+    {
+      "id": "SNP-SKU-CP-ACH-41-D2C",
+      "skuId": "SKU-CP-ACH-41",
+      "skuCode": "CP-ACH-WHT-EU41",
+      "productName": "COMMON PROJECTS 아킬레스 로우 스웨이드 힐탭 스니커즈 화이트",
+      "channelCode": "D2C",
+      "reportedQty": 1,
+      "ledgerAvailableQty": 1,
+      "isMismatched": false,
+      "lastCheckedAt": "2026-12-16T04:14:19.641Z"
+    },
+    {
+      "id": "SNP-SKU-CP-ACH-41-KREAM",
+      "skuId": "SKU-CP-ACH-41",
+      "skuCode": "CP-ACH-WHT-EU41",
+      "productName": "COMMON PROJECTS 아킬레스 로우 스웨이드 힐탭 스니커즈 화이트",
+      "channelCode": "KREAM",
+      "reportedQty": 1,
+      "ledgerAvailableQty": 1,
+      "isMismatched": false,
+      "lastCheckedAt": "2026-12-16T04:14:19.641Z"
+    },
+    {
+      "id": "SNP-SKU-CP-ACH-41-MUSTIT",
+      "skuId": "SKU-CP-ACH-41",
+      "skuCode": "CP-ACH-WHT-EU41",
+      "productName": "COMMON PROJECTS 아킬레스 로우 스웨이드 힐탭 스니커즈 화이트",
+      "channelCode": "MUSTIT",
+      "reportedQty": 1,
+      "ledgerAvailableQty": 1,
+      "isMismatched": false,
+      "lastCheckedAt": "2026-12-16T04:14:19.641Z"
+    },
+    {
+      "id": "SNP-SKU-CP-ACH-41-TRENBE",
+      "skuId": "SKU-CP-ACH-41",
+      "skuCode": "CP-ACH-WHT-EU41",
+      "productName": "COMMON PROJECTS 아킬레스 로우 스웨이드 힐탭 스니커즈 화이트",
+      "channelCode": "TRENBE",
+      "reportedQty": 2,
+      "ledgerAvailableQty": 1,
+      "isMismatched": true,
+      "lastCheckedAt": "2026-12-16T04:14:19.641Z"
+    },
+    {
+      "id": "SNP-SKU-MM-COAT-40-D2C",
+      "skuId": "SKU-MM-COAT-40",
+      "skuCode": "MM-MADM-CML-IT40",
+      "productName": "MAX MARA 마담 더블 브레스티드 카멜 울 코트",
+      "channelCode": "D2C",
+      "reportedQty": 2,
+      "ledgerAvailableQty": 2,
+      "isMismatched": false,
+      "lastCheckedAt": "2026-12-16T04:14:19.641Z"
+    },
+    {
+      "id": "SNP-SKU-MM-COAT-40-KREAM",
+      "skuId": "SKU-MM-COAT-40",
+      "skuCode": "MM-MADM-CML-IT40",
+      "productName": "MAX MARA 마담 더블 브레스티드 카멜 울 코트",
+      "channelCode": "KREAM",
+      "reportedQty": 2,
+      "ledgerAvailableQty": 2,
+      "isMismatched": false,
+      "lastCheckedAt": "2026-12-16T04:14:19.641Z"
+    },
+    {
+      "id": "SNP-SKU-MM-COAT-40-MUSTIT",
+      "skuId": "SKU-MM-COAT-40",
+      "skuCode": "MM-MADM-CML-IT40",
+      "productName": "MAX MARA 마담 더블 브레스티드 카멜 울 코트",
+      "channelCode": "MUSTIT",
+      "reportedQty": 2,
+      "ledgerAvailableQty": 2,
+      "isMismatched": false,
+      "lastCheckedAt": "2026-12-16T04:14:19.641Z"
+    },
+    {
+      "id": "SNP-SKU-MM-COAT-40-TRENBE",
+      "skuId": "SKU-MM-COAT-40",
+      "skuCode": "MM-MADM-CML-IT40",
+      "productName": "MAX MARA 마담 더블 브레스티드 카멜 울 코트",
+      "channelCode": "TRENBE",
+      "reportedQty": 2,
+      "ledgerAvailableQty": 2,
+      "isMismatched": false,
+      "lastCheckedAt": "2026-12-16T04:14:19.641Z"
+    },
+    {
+      "id": "SNP-SKU-MM-COAT-42-D2C",
+      "skuId": "SKU-MM-COAT-42",
+      "skuCode": "MM-MADM-CML-IT42",
+      "productName": "MAX MARA 마담 더블 브레스티드 카멜 울 코트",
+      "channelCode": "D2C",
+      "reportedQty": 2,
+      "ledgerAvailableQty": 2,
+      "isMismatched": false,
+      "lastCheckedAt": "2026-12-16T04:14:19.641Z"
+    },
+    {
+      "id": "SNP-SKU-MM-COAT-42-KREAM",
+      "skuId": "SKU-MM-COAT-42",
+      "skuCode": "MM-MADM-CML-IT42",
+      "productName": "MAX MARA 마담 더블 브레스티드 카멜 울 코트",
+      "channelCode": "KREAM",
+      "reportedQty": 2,
+      "ledgerAvailableQty": 2,
+      "isMismatched": false,
+      "lastCheckedAt": "2026-12-16T04:14:19.641Z"
+    },
+    {
+      "id": "SNP-SKU-MM-COAT-42-MUSTIT",
+      "skuId": "SKU-MM-COAT-42",
+      "skuCode": "MM-MADM-CML-IT42",
+      "productName": "MAX MARA 마담 더블 브레스티드 카멜 울 코트",
+      "channelCode": "MUSTIT",
+      "reportedQty": 2,
+      "ledgerAvailableQty": 2,
+      "isMismatched": false,
+      "lastCheckedAt": "2026-12-16T04:14:19.641Z"
+    },
+    {
+      "id": "SNP-SKU-MM-COAT-42-TRENBE",
+      "skuId": "SKU-MM-COAT-42",
+      "skuCode": "MM-MADM-CML-IT42",
+      "productName": "MAX MARA 마담 더블 브레스티드 카멜 울 코트",
+      "channelCode": "TRENBE",
+      "reportedQty": 2,
+      "ledgerAvailableQty": 2,
+      "isMismatched": false,
+      "lastCheckedAt": "2026-12-16T04:14:19.641Z"
+    },
+    {
+      "id": "SNP-SKU-HM-PICO18-OS-D2C",
+      "skuId": "SKU-HM-PICO18-OS",
+      "skuCode": "HM-PICO18-ETP-OS",
+      "productName": "HERMÈS 피코탄 락 18 에토프 토고 팔라듐 하드웨어",
+      "channelCode": "D2C",
+      "reportedQty": 1,
+      "ledgerAvailableQty": 1,
+      "isMismatched": false,
+      "lastCheckedAt": "2026-12-16T04:14:19.641Z"
+    },
+    {
+      "id": "SNP-SKU-HM-PICO18-OS-KREAM",
+      "skuId": "SKU-HM-PICO18-OS",
+      "skuCode": "HM-PICO18-ETP-OS",
+      "productName": "HERMÈS 피코탄 락 18 에토프 토고 팔라듐 하드웨어",
+      "channelCode": "KREAM",
+      "reportedQty": 1,
+      "ledgerAvailableQty": 1,
+      "isMismatched": false,
+      "lastCheckedAt": "2026-12-16T04:14:19.641Z"
+    },
+    {
+      "id": "SNP-SKU-HM-PICO18-OS-MUSTIT",
+      "skuId": "SKU-HM-PICO18-OS",
+      "skuCode": "HM-PICO18-ETP-OS",
+      "productName": "HERMÈS 피코탄 락 18 에토프 토고 팔라듐 하드웨어",
+      "channelCode": "MUSTIT",
+      "reportedQty": 1,
+      "ledgerAvailableQty": 1,
+      "isMismatched": false,
+      "lastCheckedAt": "2026-12-16T04:14:19.641Z"
+    },
+    {
+      "id": "SNP-SKU-HM-PICO18-OS-TRENBE",
+      "skuId": "SKU-HM-PICO18-OS",
+      "skuCode": "HM-PICO18-ETP-OS",
+      "productName": "HERMÈS 피코탄 락 18 에토프 토고 팔라듐 하드웨어",
+      "channelCode": "TRENBE",
+      "reportedQty": 1,
+      "ledgerAvailableQty": 1,
+      "isMismatched": false,
+      "lastCheckedAt": "2026-12-16T04:14:19.641Z"
+    },
+    {
+      "id": "SNP-SKU-PR-TRENCH-40-D2C",
+      "skuId": "SKU-PR-TRENCH-40",
+      "skuCode": "PR-RNLN-BLK-IT40",
+      "productName": "PRADA 리나일론 개버딘 더블 트렌치 코트 블랙",
+      "channelCode": "D2C",
+      "reportedQty": 2,
+      "ledgerAvailableQty": 2,
+      "isMismatched": false,
+      "lastCheckedAt": "2026-12-16T04:14:19.641Z"
+    },
+    {
+      "id": "SNP-SKU-PR-TRENCH-40-KREAM",
+      "skuId": "SKU-PR-TRENCH-40",
+      "skuCode": "PR-RNLN-BLK-IT40",
+      "productName": "PRADA 리나일론 개버딘 더블 트렌치 코트 블랙",
+      "channelCode": "KREAM",
+      "reportedQty": 2,
+      "ledgerAvailableQty": 2,
+      "isMismatched": false,
+      "lastCheckedAt": "2026-12-16T04:14:19.641Z"
+    },
+    {
+      "id": "SNP-SKU-PR-TRENCH-40-MUSTIT",
+      "skuId": "SKU-PR-TRENCH-40",
+      "skuCode": "PR-RNLN-BLK-IT40",
+      "productName": "PRADA 리나일론 개버딘 더블 트렌치 코트 블랙",
+      "channelCode": "MUSTIT",
+      "reportedQty": 2,
+      "ledgerAvailableQty": 2,
+      "isMismatched": false,
+      "lastCheckedAt": "2026-12-16T04:14:19.641Z"
+    },
+    {
+      "id": "SNP-SKU-PR-TRENCH-40-TRENBE",
+      "skuId": "SKU-PR-TRENCH-40",
+      "skuCode": "PR-RNLN-BLK-IT40",
+      "productName": "PRADA 리나일론 개버딘 더블 트렌치 코트 블랙",
+      "channelCode": "TRENBE",
+      "reportedQty": 2,
+      "ledgerAvailableQty": 2,
+      "isMismatched": false,
+      "lastCheckedAt": "2026-12-16T04:14:19.641Z"
+    },
+    {
+      "id": "SNP-SKU-MU-WANDER-OS-D2C",
+      "skuId": "SKU-MU-WANDER-OS",
+      "skuCode": "MU-WNDR-BLK-OS",
+      "productName": "MIU MIU 완더 마테라쎄 나파 레더 미니 호보백",
+      "channelCode": "D2C",
+      "reportedQty": 3,
+      "ledgerAvailableQty": 3,
+      "isMismatched": false,
+      "lastCheckedAt": "2026-12-16T04:14:19.641Z"
+    },
+    {
+      "id": "SNP-SKU-MU-WANDER-OS-KREAM",
+      "skuId": "SKU-MU-WANDER-OS",
+      "skuCode": "MU-WNDR-BLK-OS",
+      "productName": "MIU MIU 완더 마테라쎄 나파 레더 미니 호보백",
+      "channelCode": "KREAM",
+      "reportedQty": 3,
+      "ledgerAvailableQty": 3,
+      "isMismatched": false,
+      "lastCheckedAt": "2026-12-16T04:14:19.641Z"
+    },
+    {
+      "id": "SNP-SKU-MU-WANDER-OS-MUSTIT",
+      "skuId": "SKU-MU-WANDER-OS",
+      "skuCode": "MU-WNDR-BLK-OS",
+      "productName": "MIU MIU 완더 마테라쎄 나파 레더 미니 호보백",
+      "channelCode": "MUSTIT",
+      "reportedQty": 3,
+      "ledgerAvailableQty": 3,
+      "isMismatched": false,
+      "lastCheckedAt": "2026-12-16T04:14:19.641Z"
+    },
+    {
+      "id": "SNP-SKU-MU-WANDER-OS-TRENBE",
+      "skuId": "SKU-MU-WANDER-OS",
+      "skuCode": "MU-WNDR-BLK-OS",
+      "productName": "MIU MIU 완더 마테라쎄 나파 레더 미니 호보백",
+      "channelCode": "TRENBE",
+      "reportedQty": 3,
+      "ledgerAvailableQty": 3,
+      "isMismatched": false,
+      "lastCheckedAt": "2026-12-16T04:14:19.641Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ORD-001",
+      "orderNumber": "ORD-261215-001",
+      "channelCode": "D2C",
+      "externalOrderId": "D2C-WEB-90412",
+      "idempotencyKey": "SEED-ORD-20261215-01",
+      "customerName": "김하은",
+      "customerPhone": "010-4821-9034",
+      "shippingAddress": "서울특별시 강남구 압구정로 412, 1204호",
+      "memberTier": "VIP",
+      "skuId": "SKU-CH-FLAP-OS",
+      "skuCode": "CH-FLAP-BLK-OS",
+      "productName": "CHANEL 클래식 미디움 플랩백 블랙 금장 램스킨",
+      "productImageUrl": "/src/assets/images/luxury_bag_hero_1797396427454.jpg",
+      "assignedUnitSerial": "AT-CH26-0001",
+      "qcPhotoUrls": [
+        "/src/assets/images/luxury_qc_dustbag_1797396428953.jpg",
+        "/src/assets/images/luxury_bag_hero_1797396427454.jpg"
+      ],
+      "qty": 1,
+      "unitPriceKrw": 14180000,
+      "unitLandedCostKrw": 11420000,
+      "channelFeeKrw": 0,
+      "pgFeeKrw": 453760,
+      "netMarginKrw": 2306240,
+      "status": "PICKING",
+      "courierName": null,
+      "trackingNumber": null,
+      "createdAt": "2026-12-16T03:14:19.641Z",
+      "shippedAt": null
+    },
+    {
+      "id": "ORD-002",
+      "orderNumber": "ORD-261215-002",
+      "channelCode": "KREAM",
+      "externalOrderId": "KRM-8812039",
+      "idempotencyKey": "SEED-ORD-20261215-02",
+      "customerName": "이도현",
+      "customerPhone": "010-7712-3310",
+      "shippingAddress": "경기도 성남시 분당구 판교역로 230, B동 802호",
+      "memberTier": "STANDARD",
+      "skuId": "SKU-CE-TOTE-OS",
+      "skuCode": "CE-CABA-NAT-OS",
+      "productName": "CELINE 카바스 캔버스 카프스킨 트림 토트백",
+      "productImageUrl": "/src/assets/images/luxury_tote_canvas_1797396428872.jpg",
+      "assignedUnitSerial": "AT-CE26-0011",
+      "qcPhotoUrls": [
+        "/src/assets/images/luxury_qc_dustbag_1797396428953.jpg",
+        "/src/assets/images/luxury_tote_canvas_1797396428872.jpg"
+      ],
+      "qty": 1,
+      "unitPriceKrw": 2480000,
+      "unitLandedCostKrw": 1840000,
+      "channelFeeKrw": 210800,
+      "pgFeeKrw": 0,
+      "netMarginKrw": 429200,
+      "status": "RESERVED",
+      "courierName": null,
+      "trackingNumber": null,
+      "createdAt": "2026-12-16T01:14:19.641Z",
+      "shippedAt": null
+    },
+    {
+      "id": "ORD-003",
+      "orderNumber": "ORD-261214-018",
+      "channelCode": "MUSTIT",
+      "externalOrderId": "MST-559102",
+      "idempotencyKey": "SEED-ORD-20261214-18",
+      "customerName": "정수빈",
+      "customerPhone": "010-2291-8104",
+      "shippingAddress": "서울특별시 용산구 한남대로 91, 502호",
+      "memberTier": "STANDARD",
+      "skuId": "SKU-CP-ACH-38",
+      "skuCode": "CP-ACH-WHT-EU38",
+      "productName": "COMMON PROJECTS 아킬레스 로우 스니커즈 화이트 (EU 38)",
+      "productImageUrl": "/src/assets/images/luxury_sneakers_white_1797396427747.jpg",
+      "assignedUnitSerial": "AT-CP26-0098",
+      "qcPhotoUrls": [
+        "/src/assets/images/luxury_qc_dustbag_1797396428953.jpg",
+        "/src/assets/images/luxury_sneakers_white_1797396427747.jpg"
+      ],
+      "qty": 1,
+      "unitPriceKrw": 560000,
+      "unitLandedCostKrw": 385000,
+      "channelFeeKrw": 67200,
+      "pgFeeKrw": 0,
+      "netMarginKrw": 107800,
+      "status": "SHIPPED",
+      "courierName": "CJ대한통운(안심특송)",
+      "trackingNumber": "684910293841",
+      "createdAt": "2026-12-15T07:14:19.641Z",
+      "shippedAt": "2026-12-15T15:14:19.641Z"
+    },
+    {
+      "id": "ORD-004",
+      "orderNumber": "ORD-261213-009",
+      "channelCode": "TRENBE",
+      "externalOrderId": "TRB-330192",
+      "idempotencyKey": "SEED-ORD-20261213-09",
+      "customerName": "최민지",
+      "customerPhone": "010-9102-4421",
+      "shippingAddress": "부산광역시 해운대구 마린시티2로 33, 2103호",
+      "memberTier": "STANDARD",
+      "skuId": "SKU-CE-TOTE-OS",
+      "skuCode": "CE-CABA-NAT-OS",
+      "productName": "CELINE 카바스 캔버스 카프스킨 트림 토트백",
+      "productImageUrl": "/src/assets/images/luxury_tote_canvas_1797396428872.jpg",
+      "assignedUnitSerial": "AT-CE26-0008",
+      "qcPhotoUrls": [
+        "/src/assets/images/luxury_qc_dustbag_1797396428953.jpg",
+        "/src/assets/images/luxury_tote_canvas_1797396428872.jpg"
+      ],
+      "qty": 1,
+      "unitPriceKrw": 2590000,
+      "unitLandedCostKrw": 1840000,
+      "channelFeeKrw": 297850,
+      "pgFeeKrw": 0,
+      "netMarginKrw": 452150,
+      "status": "RMA_REQUESTED",
+      "courierName": "우체국택배",
+      "trackingNumber": "6091283746120",
+      "createdAt": "2026-12-14T03:14:19.641Z",
+      "shippedAt": "2026-12-14T11:14:19.641Z"
+    },
+    {
+      "id": "ORD-005",
+      "orderNumber": "ORD-261212-004",
+      "channelCode": "D2C",
+      "externalOrderId": "D2C-WEB-89811",
+      "idempotencyKey": "SEED-ORD-20261212-04",
+      "customerName": "한지우",
+      "customerPhone": "010-5519-7283",
+      "shippingAddress": "서울특별시 서초구 반포대로 222, 901호",
+      "memberTier": "VVIP",
+      "skuId": "SKU-MM-COAT-40",
+      "skuCode": "MM-MADM-CML-IT40",
+      "productName": "MAX MARA 마담 더블 브레스티드 카멜 울 코트 (IT 40)",
+      "productImageUrl": "/src/assets/images/luxury_coat_camel_1797396428072.jpg",
+      "assignedUnitSerial": "AT-MM26-0299",
+      "qcPhotoUrls": [
+        "/src/assets/images/luxury_qc_dustbag_1797396428953.jpg",
+        "/src/assets/images/luxury_coat_camel_1797396428072.jpg"
+      ],
+      "qty": 1,
+      "unitPriceKrw": 3780000,
+      "unitLandedCostKrw": 2980000,
+      "channelFeeKrw": 0,
+      "pgFeeKrw": 120960,
+      "netMarginKrw": 679040,
+      "status": "DELIVERED",
+      "courierName": "CJ대한통운(안심특송)",
+      "trackingNumber": "684910211002",
+      "createdAt": "2026-12-13T02:14:19.641Z",
+      "shippedAt": "2026-12-13T12:14:19.641Z"
+    },
+    {
+      "id": "ORD-006",
+      "orderNumber": "ORD-261215-003",
+      "channelCode": "BALAAN",
+      "externalOrderId": "BLN-772910",
+      "idempotencyKey": "SEED-ORD-20261215-03",
+      "customerName": "박소연",
+      "customerPhone": "010-3381-9201",
+      "shippingAddress": "서울특별시 성동구 서울숲2길 32-14, 1502호",
+      "memberTier": "STANDARD",
+      "skuId": "SKU-HM-PICO18-OS",
+      "skuCode": "HM-PICO18-ETP-OS",
+      "productName": "HERMÈS 피코탄 락 18 에토프 토고 팔라듐 하드웨어",
+      "productImageUrl": "/src/assets/images/luxury_tote_canvas_1797396428872.jpg",
+      "assignedUnitSerial": "AT-HM26-0401",
+      "qcPhotoUrls": [
+        "/src/assets/images/luxury_qc_dustbag_1797396428953.jpg",
+        "/src/assets/images/luxury_tote_canvas_1797396428872.jpg"
+      ],
+      "qty": 1,
+      "unitPriceKrw": 7150000,
+      "unitLandedCostKrw": 5250000,
+      "channelFeeKrw": 929500,
+      "pgFeeKrw": 0,
+      "netMarginKrw": 970500,
+      "status": "RESERVED",
+      "courierName": null,
+      "trackingNumber": null,
+      "createdAt": "2026-12-16T02:14:19.641Z",
+      "shippedAt": null
+    },
+    {
+      "id": "ORD-007",
+      "orderNumber": "ORD-261211-012",
+      "channelCode": "D2C",
+      "externalOrderId": "D2C-WEB-89104",
+      "idempotencyKey": "SEED-ORD-20261211-12",
+      "customerName": "서지혜",
+      "customerPhone": "010-6192-0482",
+      "shippingAddress": "서울특별시 용산구 이태원로 245, 701호",
+      "memberTier": "VIP",
+      "skuId": "SKU-MU-WANDER-OS",
+      "skuCode": "MU-WNDR-BLK-OS",
+      "productName": "MIU MIU 완더 마테라쎄 나파 레더 미니 호보백",
+      "productImageUrl": "/src/assets/images/luxury_bag_hero_1797396427454.jpg",
+      "assignedUnitSerial": "AT-MU26-0599",
+      "qcPhotoUrls": [
+        "/src/assets/images/luxury_bag_hero_1797396427454.jpg",
+        "/src/assets/images/luxury_qc_dustbag_1797396428953.jpg"
+      ],
+      "qty": 1,
+      "unitPriceKrw": 2880000,
+      "unitLandedCostKrw": 2120000,
+      "channelFeeKrw": 0,
+      "pgFeeKrw": 92160,
+      "netMarginKrw": 667840,
+      "status": "DELIVERED",
+      "courierName": "발렉스(프리미엄)",
+      "trackingNumber": "VLX-991028371",
+      "createdAt": "2026-12-12T05:14:19.641Z",
+      "shippedAt": "2026-12-12T15:14:19.641Z"
+    }
+  ],
+  "csTickets": [
+    {
+      "id": "CS-001",
+      "ticketNumber": "CS-261215-01",
+      "orderId": "ORD-001",
+      "orderNumber": "ORD-261215-001",
+      "channelCode": "D2C",
+      "customerName": "김하은",
+      "category": "COMPONENT",
+      "status": "OPEN",
+      "subject": "샤넬 클래식 플랩백 출고 전 더스트백 및 박스 실물 사진 요청",
+      "messages": [
+        {
+          "id": "MSG-1",
+          "sender": "CUSTOMER",
+          "authorName": "김하은 고객님",
+          "text": "선물용이라 박스 모서리 손상 여부와 더스트백, 인보이스 사본 포함 여부를 발송 전에 확인받고 싶습니다.",
+          "timestamp": "2026-12-16T03:44:19.641Z"
+        }
+      ],
+      "createdAt": "2026-12-16T03:44:19.641Z"
+    },
+    {
+      "id": "CS-002",
+      "ticketNumber": "CS-261215-02",
+      "orderId": "ORD-002",
+      "orderNumber": "ORD-261215-002",
+      "channelCode": "KREAM",
+      "customerName": "이도현",
+      "category": "SHIPPING",
+      "status": "IN_PROGRESS",
+      "subject": "KREAM 주문 오늘 당일 출고 가능 여부 문의",
+      "messages": [
+        {
+          "id": "MSG-2",
+          "sender": "CUSTOMER",
+          "authorName": "이도현 고객님",
+          "text": "금일 오전 결제 완료했는데 오늘 오후 중으로 송장 등록 및 발송 처리되나요?",
+          "timestamp": "2026-12-16T02:14:19.641Z"
+        },
+        {
+          "id": "MSG-3",
+          "sender": "AGENT",
+          "authorName": "윤서아 (CS팀)",
+          "text": "네 고객님, 현재 개체 시리얼(AT-CE26-0011) 배정 완료되어 오후 4시 전 안심특송 출고 예정입니다.",
+          "timestamp": "2026-12-16T02:44:19.641Z"
+        }
+      ],
+      "createdAt": "2026-12-16T02:14:19.641Z"
+    },
+    {
+      "id": "CS-003",
+      "ticketNumber": "CS-261214-09",
+      "orderId": "ORD-004",
+      "orderNumber": "ORD-261213-009",
+      "channelCode": "TRENBE",
+      "customerName": "최민지",
+      "category": "RETURN_EXCHANGE",
+      "status": "IN_PROGRESS",
+      "subject": "셀린느 카바스 백 사이즈 미스 단순 변심 반품 회수 요청",
+      "messages": [
+        {
+          "id": "MSG-4",
+          "sender": "CUSTOMER",
+          "authorName": "최민지 고객님",
+          "text": "생각보다 크기가 커서 보안 실링태그 미제거 상태로 반품 접수했습니다. 수거 일정 안내 부탁드려요.",
+          "timestamp": "2026-12-15T17:14:19.641Z"
+        }
+      ],
+      "createdAt": "2026-12-15T17:14:19.641Z"
+    }
+  ],
+  "rmaRequests": [
+    {
+      "id": "RMA-001",
+      "rmaNumber": "RMA-2026-0104",
+      "orderId": "ORD-004",
+      "orderNumber": "ORD-261213-009",
+      "skuId": "SKU-CE-TOTE-OS",
+      "skuCode": "CE-CABA-NAT-OS",
+      "productName": "CELINE 카바스 캔버스 카프스킨 트림 토트백",
+      "unitSerialCode": "AT-CE26-0008",
+      "requestType": "RETURN",
+      "reason": "단순 변심 (사이즈/무게감 불만족, 실링태그 미제거)",
+      "inspectionGrade": "PENDING",
+      "inspectorNote": "",
+      "restockedToLedger": false,
+      "refundAmountKrw": 2590000,
+      "createdAt": "2026-12-15T19:14:19.641Z",
+      "inspectedAt": null
+    },
+    {
+      "id": "RMA-002",
+      "rmaNumber": "RMA-2026-0099",
+      "orderId": "ORD-003",
+      "orderNumber": "ORD-261214-018",
+      "skuId": "SKU-CP-ACH-41",
+      "skuCode": "CP-ACH-WHT-EU41",
+      "productName": "COMMON PROJECTS 아킬레스 로우 스니커즈 화이트 (EU 41)",
+      "unitSerialCode": "AT-CP26-0190",
+      "requestType": "RETURN",
+      "reason": "사이즈 교환 요청 후 반품 전환",
+      "inspectionGrade": "DEFECTIVE_B_GRADE",
+      "inspectorNote": "실외 착화로 인한 아웃솔 미세 오염 확인 -> B급 격리(가용재고 미복원)",
+      "restockedToLedger": false,
+      "refundAmountKrw": 520000,
+      "createdAt": "2026-12-15T03:14:19.641Z",
+      "inspectedAt": "2026-12-15T23:14:19.641Z"
+    }
+  ],
+  "alimtalkLogs": [
+    {
+      "id": "ALM-01",
+      "orderId": "ORD-001",
+      "orderNumber": "ORD-261215-001",
+      "templateCode": "ATELIER_ORDER_RESERVED",
+      "recipientPhone": "010-4821-9034",
+      "messagePreview": "[ATELIER] 김하은님, 주문(ORD-261215-001) 정품 개체 배정 및 출고 검수가 시작되었습니다.",
+      "status": "SENT",
+      "sentAt": "2026-12-16T03:14:19.641Z"
+    },
+    {
+      "id": "ALM-02",
+      "orderId": "ORD-003",
+      "orderNumber": "ORD-261214-018",
+      "templateCode": "ATELIER_SHIPPED_TRACKING",
+      "recipientPhone": "010-2291-8104",
+      "messagePreview": "[ATELIER] 정수빈님, 주문 상품이 CJ대한통운(684910293841)으로 안전하게 발송되었습니다.",
+      "status": "SENT",
+      "sentAt": "2026-12-15T15:14:19.641Z"
+    },
+    {
+      "id": "ALM-03",
+      "orderId": "ORD-004",
+      "orderNumber": "ORD-261213-009",
+      "templateCode": "ATELIER_RMA_RECEIVED",
+      "recipientPhone": "010-9102-4421",
+      "messagePreview": "[ATELIER] 최민지님, 반품 상품(RMA-2026-0104)이 물류센터에 회수 입고되어 정밀 검수 중입니다.",
+      "status": "SENT",
+      "sentAt": "2026-12-16T04:14:19.641Z"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "AUD-01",
+      "actorRole": "MD_SOURCING",
+      "actorName": "김서연",
+      "action": "PO_LANDED_COST_CALC",
+      "target": "PO-2026-1208",
+      "detail": "LuisaViaRoma EUR 1,502 환율 및 관세 13% 반영 원가 확정",
+      "createdAt": "2026-12-14T13:14:19.641Z"
+    },
+    {
+      "id": "AUD-02",
+      "actorRole": "WAREHOUSE_LOGISTICS",
+      "actorName": "박지훈",
+      "action": "EXCEL_INBOUND_CONFIRM",
+      "target": "BATCH-2601",
+      "detail": "6개 행 검증 통과 및 개체 시리얼 6건 생성 완료",
+      "createdAt": "2026-12-14T05:14:19.641Z"
+    },
+    {
+      "id": "AUD-03",
+      "actorRole": "ONLINE_OPS",
+      "actorName": "강민혁",
+      "action": "CHANNEL_STOCK_AUDIT",
+      "target": "KREAM / MUSTIT / TRENBE",
+      "detail": "실시간 원장 대비 3개 채널 재고 불일치 3건 감지",
+      "createdAt": "2026-12-16T04:14:19.641Z"
+    }
+  ]
+}

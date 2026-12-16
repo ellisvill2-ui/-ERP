@@ -1,0 +1,425 @@
+// ATELIER OPS — Luxury Parallel Import & Concierge OMS/ERP Prisma Schema
+// PostgreSQL Relational Schema Blueprint
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ============================================================================
+// 1. RBAC & AUDIT LOGS
+// ============================================================================
+
+enum DepartmentRole {
+  ADMIN_EXEC
+  MD_SOURCING
+  WAREHOUSE_LOGISTICS
+  ONLINE_OPS
+  CS_MANAGER
+  FINANCE_SETTLEMENT
+}
+
+model StaffUser {
+  id           String         @id @default(cuid())
+  email        String         @unique
+  name         String
+  role         DepartmentRole
+  isActive     Boolean        @default(true)
+  createdAt    DateTime       @default(now())
+  auditLogs    AuditLog[]
+}
+
+model AuditLog {
+  id           String    @id @default(cuid())
+  actorId      String
+  actor        StaffUser @relation(fields: [actorId], references: [id])
+  action       String
+  entityType   String
+  entityId     String
+  beforeState  Json?
+  afterState   Json?
+  ipAddress    String?
+  createdAt    DateTime  @default(now())
+
+  @@index([entityType, entityId])
+  @@index([createdAt])
+}
+
+// ============================================================================
+// 2. SOURCING, PO, CUSTOMS & LANDED COST
+// ============================================================================
+
+enum PoStatus {
+  DRAFT
+  ORDERED
+  IN_TRANSIT
+  CUSTOMS_CLEARING
+  RECEIVED
+  CLOSED
+}
+
+model BoutiqueSupplier {
+  id              String                @id @default(cuid())
+  code            String                @unique
+  name            String
+  country         String
+  defaultCurrency String                @default("EUR")
+  excelTemplates  ExcelMappingTemplate[]
+  purchaseOrders  PurchaseOrder[]
+}
+
+model PurchaseOrder {
+  id                   String           @id @default(cuid())
+  poNumber             String           @unique
+  supplierId           String
+  supplier             BoutiqueSupplier @relation(fields: [supplierId], references: [id])
+  invoiceNumber        String
+  currency             String           @default("EUR")
+  fxRate               Decimal          @db.Decimal(12, 4)
+  intlShippingFeeKrw   Int              @default(0)
+  customsDutyRatePct   Decimal          @db.Decimal(5, 2)
+  vatRatePct           Decimal          @default(10.0) @db.Decimal(5, 2)
+  customsBrokerFeeKrw  Int              @default(0)
+  awbTrackingNo        String?
+  status               PoStatus         @default(ORDERED)
+  orderedAt            DateTime         @default(now())
+  clearedAt            DateTime?
+  items                PurchaseOrderItem[]
+  excelBatches         ExcelImportBatch[]
+}
+
+model PurchaseOrderItem {
+  id                  String        @id @default(cuid())
+  poId                String
+  po                  PurchaseOrder @relation(fields: [poId], references: [id])
+  skuId               String
+  sku                 ProductSku    @relation(fields: [skuId], references: [id])
+  orderedQty          Int
+  receivedQty         Int           @default(0)
+  unitWholesalePrice  Decimal       @db.Decimal(12, 2)
+  landedCostUnitKrw   Int
+}
+
+// ============================================================================
+// 3. MASTER PRODUCTS, SKUS & SERIALIZED LUXURY UNITS
+// ============================================================================
+
+enum ProductCategory {
+  BAG
+  APPAREL
+  SHOES
+  ACCESSORY
+}
+
+model Product {
+  id              String          @id @default(cuid())
+  styleCode       String          @unique
+  brand           String
+  nameKo          String
+  nameEn          String
+  category        ProductCategory
+  season          String
+  originCountry   String
+  material        String
+  isPreOrder      Boolean         @default(false)
+  detailTemplate  DetailPageTemplate?
+  mediaAssets     MediaAsset[]
+  skus            ProductSku[]
+  channelListings ChannelListing[]
+  createdAt       DateTime        @default(now())
+  updatedAt       DateTime        @updatedAt
+}
+
+model ProductSku {
+  id                  String              @id @default(cuid())
+  skuCode             String              @unique
+  barcode             String              @unique
+  productId           String
+  product             Product             @relation(fields: [productId], references: [id])
+  color               String
+  rawSize             String
+  normalizedSize      String
+  sizeSystem          String              // EU | IT | US | CM | FREE
+  landedCostKrw       Int
+  baseRetailPriceKrw  Int
+  safetyStock         Int                 @default(1)
+  balance             InventoryBalance?
+  ledgerEntries       InventoryLedger[]
+  serializedUnits     SerializedItemUnit[]
+  poItems             PurchaseOrderItem[]
+  orderItems          OrderItem[]
+  channelStocks       ChannelStockSnapshot[]
+}
+
+enum UnitLifecycleState {
+  IN_STOCK
+  RESERVED
+  SHIPPED
+  RETURN_INSPECTING
+  RESALE_READY
+  DEFECTIVE_B_GRADE
+  REPAIR_OR_DISCARD
+}
+
+model SerializedItemUnit {
+  id                String             @id @default(cuid())
+  serialCode        String             @unique
+  skuId             String
+  sku               ProductSku         @relation(fields: [skuId], references: [id])
+  batchId           String?
+  batch             ExcelImportBatch?  @relation(fields: [batchId], references: [id])
+  state             UnitLifecycleState @default(IN_STOCK)
+  hasDustbag        Boolean            @default(true)
+  hasOriginalBox    Boolean            @default(true)
+  hasGuaranteeCard  Boolean            @default(true)
+  hasExtraTag       Boolean            @default(false)
+  qcPhotoUrls       String[]
+  qcNotes           String?
+  locationBin       String?
+  createdAt         DateTime           @default(now())
+}
+
+// ============================================================================
+// 4. EXCEL AUTO-RECEIVING & NORMALIZATION
+// ============================================================================
+
+model ExcelMappingTemplate {
+  id             String           @id @default(cuid())
+  name           String
+  supplierId     String
+  supplier       BoutiqueSupplier @relation(fields: [supplierId], references: [id])
+  columnMapping  Json             // { skuColumn, sizeColumn, qtyColumn, priceColumn, currencyColumn }
+  sizeStandard   String           // IT | EU | US
+  createdAt      DateTime         @default(now())
+}
+
+model ExcelImportBatch {
+  id             String               @id @default(cuid())
+  poId           String?
+  po             PurchaseOrder?       @relation(fields: [poId], references: [id])
+  fileName       String
+  totalRows      Int
+  validRows      Int
+  errorRows      Int
+  status         String               // PREVIEW | CONFIRMED | REJECTED
+  confirmedBy    String?
+  confirmedAt    DateTime?
+  units          SerializedItemUnit[]
+  createdAt      DateTime             @default(now())
+}
+
+// ============================================================================
+// 5. IMMUTABLE INVENTORY LEDGER (ZERO DISCREPANCY GUARANTEE)
+// ============================================================================
+
+enum LedgerEventType {
+  INBOUND_CONFIRM
+  ORDER_RESERVE
+  ORDER_CANCEL_RELEASE
+  SHIPMENT_DEDUCT
+  RMA_RETURN_RECEIVE
+  RMA_RESTOCK_AVAILABLE
+  RMA_DEFECT_QUARANTINE
+  CYCLE_COUNT_ADJUST
+}
+
+model InventoryBalance {
+  skuId               String     @id
+  sku                 ProductSku @relation(fields: [skuId], references: [id])
+  physicalQty         Int        @default(0)
+  reservedQty         Int        @default(0)
+  availableQty        Int        @default(0) // invariant: physicalQty - reservedQty
+  inboundExpectedQty  Int        @default(0)
+  returnInspectingQty Int        @default(0)
+  damagedQty          Int        @default(0)
+  version             Int        @default(1) // optimistic/pessimistic lock version
+  updatedAt           DateTime   @updatedAt
+}
+
+model InventoryLedger {
+  id              String          @id @default(cuid())
+  skuId           String
+  sku             ProductSku      @relation(fields: [skuId], references: [id])
+  eventType       LedgerEventType
+  idempotencyKey  String          @unique
+  deltaPhysical   Int             @default(0)
+  deltaReserved   Int             @default(0)
+  deltaAvailable  Int             @default(0)
+  beforeAvailable Int
+  afterAvailable  Int
+  referenceType   String          // PO | ORDER | RMA | EXCEL_BATCH | CYCLE_COUNT
+  referenceId     String
+  actorName       String
+  memo            String?
+  createdAt       DateTime        @default(now())
+
+  @@index([skuId, createdAt])
+}
+
+// ============================================================================
+// 6. CLOUD OBJECT STORAGE (S3/R2) & DETAIL PAGE BUILDER
+// ============================================================================
+
+model MediaAsset {
+  id            String   @id @default(cuid())
+  productId     String?
+  product       Product? @relation(fields: [productId], references: [id])
+  objectKey     String   @unique
+  cdnUrl        String
+  assetType     String   // STUDIO | QC_INSPECTION | COMPONENT | DETAIL_BANNER
+  mimeType      String
+  sizeBytes     Int
+  createdAt     DateTime @default(now())
+}
+
+model DetailPageTemplate {
+  id             String   @id @default(cuid())
+  productId      String   @unique
+  product        Product  @relation(fields: [productId], references: [id])
+  categoryType   ProductCategory
+  blocksJson     Json     // ordered array of enabled blocks + custom copy
+  publishedHtml  String?  @db.Text
+  isPublished    Boolean  @default(false)
+  updatedAt      DateTime @updatedAt
+}
+
+// ============================================================================
+// 7. MULTI-CHANNEL PRICING, D2C & STOCK SYNC
+// ============================================================================
+
+enum SalesChannelCode {
+  D2C
+  KREAM
+  MUSTIT
+  TRENBE
+  BALAAN
+}
+
+model ChannelListing {
+  id                 String           @id @default(cuid())
+  productId          String
+  product            Product          @relation(fields: [productId], references: [id])
+  channelCode        SalesChannelCode
+  externalProductId  String?
+  commissionRatePct  Decimal          @db.Decimal(5, 2)
+  targetMarginPct    Decimal          @db.Decimal(5, 2)
+  listedPriceKrw     Int
+  isActive           Boolean          @default(true)
+  lastSyncedAt       DateTime?
+}
+
+model ChannelStockSnapshot {
+  id                 String           @id @default(cuid())
+  skuId              String
+  sku                ProductSku       @relation(fields: [skuId], references: [id])
+  channelCode        SalesChannelCode
+  reportedQty        Int
+  ledgerAvailableQty Int
+  isMismatched       Boolean          @default(false)
+  lastCheckedAt      DateTime         @default(now())
+
+  @@unique([skuId, channelCode])
+}
+
+// ============================================================================
+// 8. UNIFIED ORDERS, FULFILLMENT, CS, RMA & SETTLEMENT
+// ============================================================================
+
+enum OrderStatus {
+  RESERVED
+  PICKING
+  PACKED_QC
+  SHIPPED
+  DELIVERED
+  CANCELLED
+  RMA_REQUESTED
+  RETURNED
+}
+
+model UnifiedOrder {
+  id                 String           @id @default(cuid())
+  orderNumber        String           @unique
+  channelCode        SalesChannelCode
+  externalOrderId    String?
+  idempotencyKey     String           @unique
+  customerName       String
+  customerPhone      String
+  shippingAddress    String
+  memberTier         String           @default("STANDARD") // STANDARD | VIP | VVIP
+  totalPaidKrw       Int
+  channelFeeKrw      Int
+  pgFeeKrw           Int              @default(0)
+  status             OrderStatus      @default(RESERVED)
+  courierName        String?
+  trackingNumber     String?
+  shippedAt          DateTime?
+  items              OrderItem[]
+  csTickets          CsTicket[]
+  rmaRequests        RmaRequest[]
+  alimtalkLogs       AlimtalkLog[]
+  createdAt          DateTime         @default(now())
+}
+
+model OrderItem {
+  id               String       @id @default(cuid())
+  orderId          String
+  order            UnifiedOrder @relation(fields: [orderId], references: [id])
+  skuId            String
+  sku              ProductSku   @relation(fields: [skuId], references: [id])
+  assignedUnitId   String?
+  qty              Int
+  unitPriceKrw     Int
+  unitLandedCostKrw Int
+}
+
+model CsTicket {
+  id             String           @id @default(cuid())
+  ticketNumber   String           @unique
+  orderId        String
+  order          UnifiedOrder     @relation(fields: [orderId], references: [id])
+  channelCode    SalesChannelCode
+  customerName   String
+  category       String           // AUTHENTICITY | SHIPPING | COMPONENT | RETURN_EXCHANGE
+  status         String           // OPEN | IN_PROGRESS | RESOLVED
+  messagesJson   Json
+  createdAt      DateTime         @default(now())
+}
+
+enum RmaInspectionGrade {
+  PENDING
+  RESALE_READY
+  DEFECTIVE_B_GRADE
+  REPAIR_OR_DISCARD
+}
+
+model RmaRequest {
+  id               String             @id @default(cuid())
+  rmaNumber        String             @unique
+  orderId          String
+  order            UnifiedOrder       @relation(fields: [orderId], references: [id])
+  skuId            String
+  unitSerialCode   String?
+  requestType      String             // RETURN | EXCHANGE
+  reason           String
+  inspectionGrade  RmaInspectionGrade @default(PENDING)
+  inspectorNote    String?
+  restockedToLedger Boolean           @default(false)
+  refundAmountKrw  Int                @default(0)
+  createdAt        DateTime           @default(now())
+  inspectedAt      DateTime?
+}
+
+model AlimtalkLog {
+  id             String       @id @default(cuid())
+  orderId        String
+  order          UnifiedOrder @relation(fields: [orderId], references: [id])
+  templateCode   String
+  recipientPhone String
+  messagePreview String
+  status         String       // SENT | FAILED
+  sentAt         DateTime     @default(now())
+}
