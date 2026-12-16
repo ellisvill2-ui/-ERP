@@ -6,6 +6,7 @@ import {
   PackagePlus,
   Upload,
 } from 'lucide-react';
+import { omsDataService } from '../services/omsDataService';
 import type { OmsStateSnapshot, ParsedExcelRow } from '../shared/types';
 import { formatDateTime, UNIT_STATE_LABELS } from '../utils/format';
 
@@ -51,15 +52,10 @@ export const ReceivingView: React.FC<ReceivingViewProps> = ({
   const handleParse = async (overrideCsv?: string, overrideTemplateId?: string) => {
     setParsing(true);
     try {
-      const res = await fetch('/api/receiving/parse', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          csvText: overrideCsv ?? csvText,
-          templateId: overrideTemplateId ?? selectedTemplateId,
-        }),
+      const data = await omsDataService.parseReceivingCsv({
+        csvText: overrideCsv ?? csvText,
+        templateId: overrideTemplateId ?? selectedTemplateId,
       });
-      const data = (await res.json()) as { rows: ParsedExcelRow[] };
       setParsedRows(data.rows);
     } finally {
       setParsing(false);

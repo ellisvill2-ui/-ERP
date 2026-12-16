@@ -6,12 +6,12 @@ import type {
   ProductSku,
 } from '../shared/types';
 
-export const IMG_BAG_HERO = '/src/assets/images/luxury_bag_hero_1797396427454.jpg';
-export const IMG_TOTE_CANVAS = '/src/assets/images/luxury_tote_canvas_1797396428872.jpg';
-export const IMG_SNEAKERS_WHITE = '/src/assets/images/luxury_sneakers_white_1797396427747.jpg';
-export const IMG_COAT_CAMEL = '/src/assets/images/luxury_coat_camel_1797396428072.jpg';
-export const IMG_QC_DUSTBAG = '/src/assets/images/luxury_qc_dustbag_1797396428953.jpg';
-export const IMG_STOREFRONT_HERO = '/src/assets/images/storefront_editorial_hero_1797396429230.jpg';
+export const IMG_BAG_HERO = '/images/luxury_bag_hero_1797396427454.jpg';
+export const IMG_TOTE_CANVAS = '/images/luxury_tote_canvas_1797396428872.jpg';
+export const IMG_SNEAKERS_WHITE = '/images/luxury_sneakers_white_1797396427747.jpg';
+export const IMG_COAT_CAMEL = '/images/luxury_coat_camel_1797396428072.jpg';
+export const IMG_QC_DUSTBAG = '/images/luxury_qc_dustbag_1797396428953.jpg';
+export const IMG_STOREFRONT_HERO = '/images/storefront_editorial_hero_1797396429230.jpg';
 
 export function createSeedState(): OmsStateSnapshot {
   const now = new Date().toISOString();

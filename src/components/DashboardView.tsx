@@ -5,8 +5,10 @@ import {
   CheckCircle2,
   Database,
   RefreshCw,
+  RotateCcw,
   X,
 } from 'lucide-react';
+import { omsDataService } from '../services/omsDataService';
 import type { OmsStateSnapshot, SalesChannelCode } from '../shared/types';
 import {
   CHANNEL_LABELS,
@@ -22,6 +24,7 @@ interface DashboardViewProps {
   onSyncChannels: (skuId?: string) => Promise<void>;
   onNavigate: (tab: NavTabId) => void;
   onQuickInspect: (target: QuickInspectTarget) => void;
+  onResetDemo?: () => Promise<void>;
 }
 
 export const DashboardView: React.FC<DashboardViewProps> = ({
@@ -29,8 +32,10 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
   onSyncChannels,
   onNavigate,
   onQuickInspect,
+  onResetDemo,
 }) => {
   const [syncing, setSyncing] = useState(false);
+  const [resetting, setResetting] = useState(false);
   const [schemaOpen, setSchemaOpen] = useState(false);
   const [schemaText, setSchemaText] = useState<string>('');
   const [loadingSchema, setLoadingSchema] = useState(false);
@@ -113,14 +118,23 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
     if (!schemaText) {
       setLoadingSchema(true);
       try {
-        const res = await fetch('/api/schema');
-        const data = (await res.json()) as { schema: string };
-        setSchemaText(data.schema);
+        const schema = await omsDataService.fetchSchema();
+        setSchemaText(schema);
       } catch {
         setSchemaText('// 스키마를 불러오지 못했습니다.');
       } finally {
         setLoadingSchema(false);
       }
+    }
+  };
+
+  const handleResetClick = async () => {
+    if (!onResetDemo) return;
+    setResetting(true);
+    try {
+      await onResetDemo();
+    } finally {
+      setResetting(false);
     }
   };
 
@@ -137,6 +151,17 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
           </p>
         </div>
         <div className="flex flex-wrap items-center gap-2.5">
+          {onResetDemo && (
+            <button
+              type="button"
+              disabled={resetting}
+              onClick={handleResetClick}
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-medium bg-white border border-[#E8E6E1] text-[#6B6861] rounded hover:border-[#A68A64] hover:text-[#141414] disabled:opacity-50 transition-colors whitespace-nowrap"
+            >
+              <RotateCcw className={`w-3.5 h-3.5 text-[#8C7355] ${resetting ? 'animate-spin' : ''}`} />
+              <span>샘플 데이터 초기화</span>
+            </button>
+          )}
           <button
             type="button"
             onClick={handleOpenSchema}

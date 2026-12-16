@@ -10,6 +10,7 @@ import { OrdersView } from './components/OrdersView';
 import { ReceivingView } from './components/ReceivingView';
 import { SlideOverDrawer } from './components/SlideOverDrawer';
 import { SourcingView } from './components/SourcingView';
+import { omsDataService } from './services/omsDataService';
 import type {
   DepartmentRole,
   DetailPageBlock,
@@ -44,11 +45,7 @@ export default function App() {
   const fetchState = useCallback(async () => {
     try {
       setLoadError(null);
-      const res = await fetch('/api/state');
-      if (!res.ok) {
-        throw new Error(`HTTP ${res.status}`);
-      }
-      const data = (await res.json()) as OmsStateSnapshot;
+      const data = await omsDataService.fetchState();
       setState(data);
     } catch (err) {
       setLoadError((err as Error).message || '운영 데이터를 불러오지 못했습니다.');
@@ -63,31 +60,32 @@ export default function App() {
     url: string,
     body?: unknown
   ): Promise<T> => {
-    const res = await fetch(url, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: body ? JSON.stringify(body) : undefined,
-    });
-    const data = (await res.json()) as T & { state?: OmsStateSnapshot; error?: string };
-    if (!res.ok) {
-      const msg = data.error ?? '요청 처리 중 오류가 발생했습니다.';
+    try {
+      const data = await omsDataService.postAction<T & { state?: OmsStateSnapshot }>(url, body);
+      if (data.state) {
+        setState(data.state);
+      }
+      return data;
+    } catch (err) {
+      const msg = (err as Error).message || '요청 처리 중 오류가 발생했습니다.';
       showToast('err', msg);
-      throw new Error(msg);
+      throw err;
     }
-    if (data.state) {
-      setState(data.state);
-    }
-    return data;
+  };
+
+  const handleResetDemo = async () => {
+    await postJson('/api/reset-demo');
+    showToast('ok', '초기 샘플 데이터로 복원되었습니다.');
   };
 
   if (loadError && !state) {
     return (
-      <div className="min-h-screen flex flex-col items-center justify-center gap-3 bg-slate-50 text-sm text-slate-600">
+      <div className="min-h-screen flex flex-col items-center justify-center gap-3 bg-[#FAF9F6] text-sm text-[#6B6861]">
         <p>운영 데이터를 불러오는 중 문제가 발생했습니다. ({loadError})</p>
         <button
           type="button"
           onClick={fetchState}
-          className="px-4 py-2 rounded-md bg-slate-900 text-white text-xs font-medium hover:bg-slate-800"
+          className="px-4 py-2 rounded bg-[#141414] text-white text-xs font-medium hover:bg-[#8C7355]"
         >
           다시 연결하기
         </button>
@@ -97,7 +95,7 @@ export default function App() {
 
   if (!state) {
     return (
-      <div className="min-h-screen flex items-center justify-center bg-slate-50 text-sm text-slate-500">
+      <div className="min-h-screen flex items-center justify-center bg-[#FAF9F6] text-sm text-[#6B6861]">
         ATELIER OPS 운영 데이터를 불러오는 중...
       </div>
     );
@@ -126,16 +124,14 @@ export default function App() {
         pendingRmaCount={pendingRmaCount}
         pendingOrdersCount={pendingOrdersCount}
         onQuickInspect={setInspectTarget}
-        onResetDemo={async () => {
-          await postJson('/api/reset-demo');
-          showToast('ok', '초기 샘플 데이터로 복원되었습니다.');
-        }}
+        onResetDemo={handleResetDemo}
       >
         {activeTab === 'dashboard' && (
           <DashboardView
             state={state}
             onNavigate={setActiveTab}
             onQuickInspect={setInspectTarget}
+            onResetDemo={handleResetDemo}
             onSyncChannels={async (skuId) => {
               const res = await postJson<{ fixedCount: number }>('/api/channels/sync', {
                 skuId,
